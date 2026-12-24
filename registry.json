@@ -15,7 +15,7 @@
    "url": "https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader.git",
    "category": "loaders",
    "licence": "See project",
-   "description": ""
+   "description": "Loads replacement game files from a folder instead of the game's archive. Used by many Nexus mods"
   },
   {
    "name": "nfgodin-spira-mod-manager",
@@ -95,7 +95,7 @@
    "url": "https://github.com/clankercode/ffx-widerscreen.git",
    "category": "mods",
    "licence": "Unlicense",
-   "description": ""
+   "description": "Fills any screen shape, from super-ultrawide to portrait, without stretching the interface. For Fahrenheit"
   },
   {
    "name": "coderwilson-ffx-blind-access",
@@ -103,7 +103,7 @@
    "url": "https://github.com/coderwilson/ffx_blind_access.git",
    "category": "mods",
    "licence": "GPL-3.0",
-   "description": ""
+   "description": "Helps blind players play FFX, with spoken guidance. Source code only, with no instructions"
   },
   {
    "name": "evelyntsmg-ffx-mods-fantasia",
@@ -119,7 +119,7 @@
    "url": "https://github.com/Exoridus/ffx-parry-mod.git",
    "category": "mods",
    "licence": "MIT",
-   "description": ""
+   "description": "Turns incoming attacks into a timing challenge: parry them. For Fahrenheit"
   },
   {
    "name": "exoridus-ffx-qol-mod",
@@ -175,7 +175,7 @@
    "url": "https://github.com/HannibalSnekter/FFX_Encounters.git",
    "category": "mods",
    "licence": "None",
-   "description": ""
+   "description": "Estimates the time a speedrun spends in random encounters, for each seed"
   },
   {
    "name": "hannibalsnekter-ffxspeedrunmod",
@@ -183,7 +183,7 @@
    "url": "https://github.com/HannibalSnekter/FFXSpeedrunMod.git",
    "category": "mods",
    "licence": "None",
-   "description": ""
+   "description": "Skips cutscenes and makes other changes for speedrunning the Steam version. Its authors advise against it for normal play"
   },
   {
    "name": "johan4863-ffx-hp-restore",
@@ -199,7 +199,7 @@
    "url": "https://github.com/jshethbright/FFX-60fps.git",
    "category": "mods",
    "licence": "Apache-2.0",
-   "description": "60 fps mod for ffx"
+   "description": "Runs the game at 60 to 240 frames a second while its logic keeps the original speed"
   },
   {
    "name": "jshethbright-ffxlipsync",
@@ -255,7 +255,7 @@
    "url": "https://github.com/Ricky-James/FFXCSS.git",
    "category": "mods",
    "licence": "None",
-   "description": "Final Fantasy X Cutscene Skip Mod [Obsolete]"
+   "description": "Skips cutscenes. Obsolete: FFXSpeedrunMod is its successor"
   },
   {
    "name": "roblesi-ffx-lsfg-fast-loads",
@@ -319,7 +319,7 @@
    "url": "https://github.com/yutamago/ffx-demaster.git",
    "category": "mods",
    "licence": "None",
-   "description": ""
+   "description": "Research and test tools behind yutamago's PS2 mods. The mods themselves are in ffx-mods"
   },
   {
    "name": "yutamago-ffx-mods",
@@ -343,7 +343,7 @@
    "url": "https://github.com/Fenrir329/FFX-Randomizer.git",
    "category": "randomizers",
    "licence": "None",
-   "description": "Copy and addons"
+   "description": "BitPatty's FFX randomizer with additions"
   },
   {
    "name": "shea093-ffx-2-remaster-randomizer",
@@ -375,7 +375,7 @@
    "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR.git",
    "category": "translations",
    "licence": "See project",
-   "description": "Tradução PT-BR (não oficial) do FINAL FANTASY X-2 HD Remaster — Windows e Steam Deck"
+   "description": "Unofficial Brazilian Portuguese translation of FFX-2 HD Remaster, for Windows and Steam Deck"
   },
   {
    "name": "wanxtitanx-ffx-translation-ptbr",
@@ -407,7 +407,7 @@
    "url": "https://github.com/carlos026/ffxTrainer.git",
    "category": "trainers",
    "licence": "None",
-   "description": ""
+   "description": "A small trainer that reads and changes HP in battle. Source code only, with no instructions"
   },
   {
    "name": "dsabre-ffx-lighting-dodger",
@@ -471,7 +471,7 @@
    "url": "https://gitlab.com/Das_Misc/FFX_HD_Save_Editor.git",
    "category": "tools",
    "licence": "See project",
-   "description": ""
+   "description": "Save editor for Final Fantasy X HD on PC, PS3 and PS Vita. Source code only"
   },
   {
    "name": "evelyntsmg-fh-tools-atelier",
@@ -479,7 +479,7 @@
    "url": "https://github.com/EvelynTSMG/fh-tools-atelier.git",
    "category": "tools",
    "licence": "MIT",
-   "description": "Fahrenheit ATEL Compiler"
+   "description": "Early, unfinished compiler for the game's ATEL scripts, for Fahrenheit"
   },
   {
    "name": "evelyntsmg-fh-tools-step",
@@ -503,7 +503,7 @@
    "url": "https://gitlab.com/ffgriever/dds-phyre-tool.git",
    "category": "tools",
    "licence": "See project",
-   "description": ""
+   "description": "Converts textures between DDS and the game's Phyre format"
   },
   {
    "name": "heartlessseph-ffx-ebp-model-replacer",
@@ -543,7 +543,7 @@
    "url": "https://github.com/Karifean/FFXDataParser.git",
    "category": "tools",
    "licence": "MIT",
-   "description": ""
+   "description": "Reads the game's data files, such as scripts, monsters and items, into readable text"
   },
   {
    "name": "michivi-vbf-fs",
@@ -559,7 +559,7 @@
    "url": "https://github.com/Nathan771/FFX-2_binary_editor.git",
    "category": "tools",
    "licence": "None",
-   "description": "Ferramenta para extração e injeção de textos nos arquivos binários de Final Fantasy X-2 (HD Remaster) . Desenvolvida para o projeto de tradução PT-BR"
+   "description": "Extracts and replaces text in FFX-2's files, made for a Brazilian Portuguese translation"
   },
   {
    "name": "nfgodin-ffx-ai-tool",
@@ -567,7 +567,7 @@
    "url": "https://github.com/NfgOdin/FFX_AI_Tool.git",
    "category": "tools",
    "licence": "None",
-   "description": ""
+   "description": "Edits monster stats, battle AI scripts and formations"
   },
   {
    "name": "nfgodin-ffx-audio-tool",
@@ -575,7 +575,7 @@
    "url": "https://github.com/NfgOdin/FFX_Audio_Tool.git",
    "category": "tools",
    "licence": "None",
-   "description": ""
+   "description": "Browses, exports and replaces audio in the game's sound banks"
   },
   {
    "name": "nfgodin-ffx-phyre-tool",
@@ -591,7 +591,7 @@
    "url": "https://github.com/NfgOdin/FFX_Shop_Tool.git",
    "category": "tools",
    "licence": "MIT",
-   "description": ""
+   "description": "Edits shop inventories, prices and equipment"
   },
   {
    "name": "nfgodin-ffx-sphere-grid-tool",
@@ -599,7 +599,7 @@
    "url": "https://github.com/NfgOdin/FFX_Sphere_Grid_Tool.git",
    "category": "tools",
    "licence": "None",
-   "description": ""
+   "description": "Visual editor for the Sphere Grid"
   },
   {
    "name": "nfgodin-spira-text-tool",
@@ -607,7 +607,7 @@
    "url": "https://github.com/NfgOdin/Spira_Text_Tool.git",
    "category": "tools",
    "licence": "None",
-   "description": ""
+   "description": "Edits and translates the text and dialogue of FFX and FFX-2"
   },
   {
    "name": "osdanova-ffxprojecteditor",
@@ -615,7 +615,7 @@
    "url": "https://github.com/osdanova/FFXProjectEditor.git",
    "category": "tools",
    "licence": "None",
-   "description": ""
+   "description": "Edits the game's files, with tools that work on the running game"
   },
   {
    "name": "pika15959-blitzball-editor-workinprogress",
@@ -663,7 +663,7 @@
    "url": "https://github.com/WanxTitanx/ffx-magic-re.git",
    "category": "tools",
    "licence": "MIT",
-   "description": ""
+   "description": "Research and tools on how the game's magic effects are built"
   },
   {
    "name": "xenusvale-ffx-decompression-project",

@@ -23,55 +23,75 @@ def write():
     from fetch_mods import installable
 
     mods = load("registry.json")["projects"]
-    rel = load("catalogue/releases.json")
-    count = collections.Counter(r["project"] for r in rel if installable(r))
-    tag = {r["project"]: r["tag"] for r in rel}
+    files = [r for r in load("catalogue/releases.json") if installable(r)]
+    tag = {r["project"]: r["tag"] for r in files}
+    contents = "\n".join(f"- [{t}](#{t.lower().replace(',', '').replace(' ', '-')}) ({sum(p['category'] == c for p in mods)})" for c, t in TITLES.items())
     s = f"""# FFX mods
 
-A collection of mods and modding tools for the Final Fantasy X/X-2 HD Remaster, started on 2026-12-24.
+Mods and modding tools for the **Final Fantasy X/X-2 HD Remaster** on PC, gathered in one place: {len(mods)} projects from GitHub and GitLab, and a catalogue of {len(load("catalogue/nexus.json"))} mods on Nexus Mods.
 
-- **`submodules/`** has the source code of all {len(mods)} projects from GitHub and GitLab, each a git submodule pinned to the version collected. They belong to their authors, under their own licences.
-- **`mods/`** has the files to install, from the newest release of the {len({a['project'] for a in rel if installable(a)})} projects that publish one, kept as their authors made them. Git ignores it, so a fresh clone starts without them.
-- **[{len(load("catalogue/nexus.json"))} Nexus Mods entries](catalogue/nexus.md)**, as a catalogue with links. The files themselves need a Nexus account.
+Everything here belongs to its authors. This repository links to their work and holds no copies of it.
 
-Fan remakes and engine ports are in a repository of their own, `ffx-remakes`.
+{contents}
+- [Nexus Mods catalogue](catalogue/nexus.md) (textures, outfits, difficulty, saves and more)
 
-## Names and updates
+Looking for fan remakes, PC ports or decompilations instead? See [ffx-remakes](https://github.com/GianmarcoRasi/ffx-remakes).
 
-Every folder is named `author-name`, in lowercase with hyphens. [registry.json](registry.json) links each of those names to the official one, its address and its category (loader, mod, tool and so on).
+## Installing a mod
+
+You don't need to clone this repository. Find the mod below, open its **Download** link, and follow its author's instructions.
+
+Most mods need a loader, and they can't all be installed together, so start by choosing one:
+
+- **[Fahrenheit](https://github.com/fahrenheit-crew/fahrenheit)** is actively developed, and many of the newer mods below are made for it. It also loads replacement game files. Start with its [installation guide](https://github.com/fahrenheit-crew/fahrenheit/blob/HEAD/docs/guides/guide-install.md).
+- **[External File Loader](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/150)** by ffgriever loads replacement files, and many Nexus mods are made for it. Fahrenheit replaces it when both are installed, and its [compatibility guide](https://github.com/fahrenheit-crew/fahrenheit/blob/HEAD/docs/guides/guide-compat.md) recommends converting those mods.
+- **[Untitled Project X](https://github.com/Kaldaien/UnX)** (UnX) is older. Fahrenheit's authors believe it is no longer supported, but some texture mods still ask for it.
+
+**Before you install anything,** back up your saves, and read the mod's own page. The mods haven't been tested for this list. A Windows Defender scan of the projects and most of their downloads found no threats on 2026-12-24, but that is no guarantee, and it doesn't cover later versions.
+"""
+    for c, title in TITLES.items():
+        s += f"\n## {title}\n\n| Project | What it does | Download | Licence |\n|---|---|---|---|\n"
+        for p in sorted((p for p in mods if p["category"] == c), key=lambda p: p["official"].split("/")[1].lower()):
+            author, name = p["official"].split("/")
+            page = p["url"][:-4]
+            get = f'[{cell(tag[p["name"]])}]({page}/releases)' if p["name"] in tag else "On its page"
+            s += f'| [{name}]({page}) by {author} | {cell(p["description"])} | {get} | {p["licence"]} |\n'
+    s += """
+"On its page" means the project publishes no ready-made download: look for instructions on its page, or build it from its source code. "None" under Licence means GitHub recognises no licence, so ask the author before you reuse or share the files.
+
+## Getting the whole collection
+
+You need [Git](https://git-scm.com/) and Python 3.9 or newer.
 
 ```
-python scripts/update.py                  # what has a newer version
-python scripts/update.py --apply          # fetch the new versions
-python scripts/fetch_mods.py              # download the files that aren't in mods/ yet
-```
-
-`--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> submodules/<name>`.
-
-## Before installing anything
-
-- Windows Defender found no threats in the projects or release files on 2026-12-24. That lowers the risk but doesn't prove they are safe, and it doesn't cover later updates. Nothing here has been run or tested, and almost none of the programs are signed by their authors.
-- The mods can't all be installed together, so choose one loader first. Fahrenheit's [compatibility guide](submodules/fahrenheit-crew-fahrenheit/docs/guides/guide-compat.md) covers Untitled Project X (UnX) and ffgriever's External File Loader, whose mods can usually be converted to Fahrenheit's format.
-- "None" under Licence means GitHub recognises no licence. Ask the author before passing those files on.
-
-## Getting everything on another PC
-
-```
+git clone https://github.com/GianmarcoRasi/ffx-mods.git
+cd ffx-mods
 git -c core.longpaths=true submodule update --init --depth 1 --jobs 8
-python scripts/update.py --apply
 python scripts/fetch_mods.py
 ```
 
-`fetch_mods.py` checks each file against the checksum GitHub publishes, where there is one, and never unpacks or starts anything. A new version goes beside the old one.
+The third command downloads every project's source code, about 2.5 GB. The last one downloads the files to install, about 3 GB. Add names to it, such as `fetch_mods.py kaldaien-unx`, to get only those.
 
-The second command moves every project to its newest version.
+| Folder or file | What it holds |
+|---|---|
+| `submodules/` | Each project's source code, as a git submodule pinned to one version |
+| `mods/` | The files to install. It appears once you run `fetch_mods.py`, and isn't part of the repository |
+| `catalogue/` | The Nexus Mods catalogue and the list of downloads |
+| `registry.json` | Links each folder's name, `author-name`, to the project's official name and address |
+| `scripts/` | Download, update and README scripts |
+
+To see which projects have newer versions, run `python scripts/update.py`. Add `--apply` to fetch them, which also needs the [GitHub CLI](https://cli.github.com/), signed in.
+
+## Suggesting a mod or a correction
+
+Is a mod missing, or a description wrong? [Open an issue](https://github.com/GianmarcoRasi/ffx-mods/issues). If you're the author of something listed here and want it changed or taken off the list, open one too.
+
+`README.md` is written by `scripts/readme.py`, so pull requests should change `registry.json` or that script.
+
+---
+
+This is an unofficial fan project, not made, endorsed or supported by Square Enix. Final Fantasy is a trademark of Square Enix. You need your own copy of the game.
 """
-    for c, title in TITLES.items():
-        s += f"\n## {title}\n\n| Folder | Official name | Licence | Files to install | Description |\n|---|---|---|---|---|\n"
-        for p in (p for p in mods if p["category"] == c):
-            n = count[p["name"]]
-            s += (f'| [{p["name"]}](submodules/{p["name"]}) | [{p["official"]}]({p["url"][:-4]}) | {p["licence"]} | '
-                  f'{cell(tag[p["name"]]) + f" ({n})" if n else ""} | {cell(p["description"])} |\n')
     (ROOT / "README.md").write_text(s, encoding="utf-8", newline="\n")
 
 
