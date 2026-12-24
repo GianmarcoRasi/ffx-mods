@@ -5,7 +5,6 @@
    "name": "fahrenheit-crew-fahrenheit",
    "official": "fahrenheit-crew/fahrenheit",
    "url": "https://github.com/fahrenheit-crew/fahrenheit.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "LGPL-3.0",
    "description": "The reverse-engineering project and mod framework for the Final Fantasy X/X-2 HD Remasters."
@@ -14,7 +13,6 @@
    "name": "ffgriever-ffx-x-2-hd-external-file-loader",
    "official": "ffgriever/ffx-x-2-hd-external-file-loader",
    "url": "https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "See project",
    "description": ""
@@ -23,7 +21,6 @@
    "name": "nfgodin-spira-mod-manager",
    "official": "NfgOdin/Spira_Mod_Manager",
    "url": "https://github.com/NfgOdin/Spira_Mod_Manager.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "None",
    "description": "A clean, fast, and secure standalone mod manager for Final Fantasy X / X-2 HD Remaster (Steam)"
@@ -32,7 +29,6 @@
    "name": "wanxtitanx-ffx-external-file-loader",
    "official": "WanxTitanx/ffx-external-file-loader",
    "url": "https://github.com/WanxTitanx/ffx-external-file-loader.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "BSD-2-Clause",
    "description": "BSD-2-Clause compatibility fork of ffgriever's FFX/X-2 external file loader for Steam BuildID 25501027"
@@ -41,7 +37,6 @@
    "name": "wanxtitanx-ffx-mod-hooks",
    "official": "WanxTitanx/ffx-mod-hooks",
    "url": "https://github.com/WanxTitanx/ffx-mod-hooks.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "None",
    "description": "FFX Mod Hooks — DLL downloads, release packages and release notes. BETA."
@@ -50,7 +45,6 @@
    "name": "wanxtitanx-ffx-mod-launcher-releases",
    "official": "WanxTitanx/ffx-mod-launcher-releases",
    "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases.git",
-   "collection": "mods",
    "category": "loaders",
    "licence": "See project",
    "description": "Official public downloads for the free FFX Mod Launcher"
@@ -59,7 +53,6 @@
    "name": "bladestorm360-ffx-x2-screen-reader",
    "official": "bladestorm360/FFX-X2-Screen-Reader",
    "url": "https://github.com/bladestorm360/FFX-X2-Screen-Reader.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Native screen-reader accessibility for Final Fantasy X HD Remaster on Steam. FFX-2 support is planned."
@@ -68,7 +61,6 @@
    "name": "clankercode-ffx-bossbars",
    "official": "clankercode/ffx-bossbars",
    "url": "https://github.com/clankercode/ffx-bossbars.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "See project",
    "description": "Boss Bars: a Fahrenheit mod for FINAL FANTASY X HD Remaster that draws a boss HP bar with titles, forms, Overdrive gauge and kill floats, plus health plates over ordinary enemies"
@@ -77,7 +69,6 @@
    "name": "clankercode-ffx-cloisterskip",
    "official": "clankercode/ffx-cloisterskip",
    "url": "https://github.com/clankercode/ffx-cloisterskip.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "See project",
    "description": "Cloister Skip: a Fahrenheit mod for FINAL FANTASY X HD Remaster that offers to skip the Cloister of Trials puzzles (with or without the Destruction Sphere chest)"
@@ -86,7 +77,6 @@
    "name": "clankercode-ffx-draw3d",
    "official": "clankercode/ffx-draw3d",
    "url": "https://github.com/clankercode/ffx-draw3d.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "Unlicense",
    "description": "draw3d: a Fahrenheit mod for FINAL FANTASY X HD Remaster that lets other mods draw markers, tags, shapes, text and textured meshes in the game's 3D world"
@@ -95,7 +85,6 @@
    "name": "clankercode-ffx-softreset",
    "official": "clankercode/ffx-softreset",
    "url": "https://github.com/clankercode/ffx-softreset.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "See project",
    "description": "Soft Reset: a Fahrenheit mod for FINAL FANTASY X HD Remaster that brings back soft reset (L1+R1+Start / R+S+T) and adds a Soft Reset button to the Esc menu and the game-over screen"
@@ -104,7 +93,6 @@
    "name": "clankercode-ffx-widerscreen",
    "official": "clankercode/ffx-widerscreen",
    "url": "https://github.com/clankercode/ffx-widerscreen.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "Unlicense",
    "description": ""
@@ -113,7 +101,6 @@
    "name": "coderwilson-ffx-blind-access",
    "official": "coderwilson/ffx_blind_access",
    "url": "https://github.com/coderwilson/ffx_blind_access.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "GPL-3.0",
    "description": ""
@@ -122,7 +109,6 @@
    "name": "evelyntsmg-ffx-mods-fantasia",
    "official": "EvelynTSMG/ffx-mods-fantasia",
    "url": "https://github.com/EvelynTSMG/ffx-mods-fantasia.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "Assorted changes and interesting modifications for Fahrenheit."
@@ -131,7 +117,6 @@
    "name": "exoridus-ffx-parry-mod",
    "official": "Exoridus/ffx-parry-mod",
    "url": "https://github.com/Exoridus/ffx-parry-mod.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": ""
@@ -140,7 +125,6 @@
    "name": "exoridus-ffx-qol-mod",
    "official": "Exoridus/ffx-qol-mod",
    "url": "https://github.com/Exoridus/ffx-qol-mod.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Experimental quality-of-life mods for Final Fantasy X HD Remaster, powered by Fahrenheit"
@@ -149,7 +133,6 @@
    "name": "exoridus-ffx-vrr-mod",
    "official": "Exoridus/ffx-vrr-mod",
    "url": "https://github.com/Exoridus/ffx-vrr-mod.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Experimental frame timing, VRR and interpolation research for Final Fantasy X HD Remaster"
@@ -158,7 +141,6 @@
    "name": "fahrenheit-crew-fh-mods-csr",
    "official": "fahrenheit-crew/fh-mods-csr",
    "url": "https://github.com/fahrenheit-crew/fh-mods-csr.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "A cutscene remover mod for FF X/X-2 HD."
@@ -167,7 +149,6 @@
    "name": "fahrenheit-crew-fh-mods-debug",
    "official": "fahrenheit-crew/fh-mods-debug",
    "url": "https://github.com/fahrenheit-crew/fh-mods-debug.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "Fahrenheit's Debug Mod for Final Fantasy X/X-2."
@@ -176,7 +157,6 @@
    "name": "fahrenheit-crew-fh-mods-efp",
    "official": "fahrenheit-crew/fh-mods-efp",
    "url": "https://github.com/fahrenheit-crew/fh-mods-efp.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "An assortment of optional, but highly recommended fixes for FF X/X-2 HD."
@@ -185,7 +165,6 @@
    "name": "fahrenheit-crew-fh-mods-truerng",
    "official": "fahrenheit-crew/fh-mods-truerng",
    "url": "https://github.com/fahrenheit-crew/fh-mods-truerng.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "A mod to suppress RNG trackability for FF X/X-2 HD."
@@ -194,7 +173,6 @@
    "name": "hannibalsnekter-ffx-encounters",
    "official": "HannibalSnekter/FFX_Encounters",
    "url": "https://github.com/HannibalSnekter/FFX_Encounters.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": ""
@@ -203,7 +181,6 @@
    "name": "hannibalsnekter-ffxspeedrunmod",
    "official": "HannibalSnekter/FFXSpeedrunMod",
    "url": "https://github.com/HannibalSnekter/FFXSpeedrunMod.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": ""
@@ -212,7 +189,6 @@
    "name": "johan4863-ffx-hp-restore",
    "official": "Johan4863/ffx-hp-restore",
    "url": "https://github.com/Johan4863/ffx-hp-restore.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "FFX HD Remaster mod that restores the party's HP to full after every battle."
@@ -221,7 +197,6 @@
    "name": "jshethbright-ffx-60fps",
    "official": "jshethbright/FFX-60fps",
    "url": "https://github.com/jshethbright/FFX-60fps.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "Apache-2.0",
    "description": "60 fps mod for ffx"
@@ -230,7 +205,6 @@
    "name": "jshethbright-ffxlipsync",
    "official": "jshethbright/FFXLipSync",
    "url": "https://github.com/jshethbright/FFXLipSync.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Voice-driven procedural lip sync for Final Fantasy X HD Remaster on Windows."
@@ -239,7 +213,6 @@
    "name": "jshethbright-ffxoptimizations",
    "official": "jshethbright/FFXOptimizations",
    "url": "https://github.com/jshethbright/FFXOptimizations.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Performance mods and texture-loading diagnostics for Final Fantasy X HD Remaster"
@@ -248,7 +221,6 @@
    "name": "kaldaien-unx",
    "official": "Kaldaien/UnX",
    "url": "https://github.com/Kaldaien/UnX.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "\"Untitled\" Project X - Technical Fixes and Enhancements for Final Fantasy X | X-2 HD Remaster"
@@ -257,7 +229,6 @@
    "name": "lawhsia-pbirdman-ffx-the-challenge-hd-v2.6f",
    "official": "lawhsia/pbirdman-FFX-The-Challenge-HD-v2.6F",
    "url": "https://github.com/lawhsia/pbirdman-FFX-The-Challenge-HD-v2.6F.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "pbirdman's \"The Challenge\" difficulty overhaul, ported from PS2 to the FFX HD Remaster (Steam/PC). Rebuilt enemy stats, formations, and AI, plus the Challenge sphere grid, renamed abilities and items, a reworked Monster Arena, and pbirdman's event dialogue. Patches into FFX_Data.vbf. Based on \"pbirdman FFX_The Challenge_v2.6F.rar\"."
@@ -266,7 +237,6 @@
    "name": "mencelot-ffx-rtx",
    "official": "mencelot/ffx-rtx",
    "url": "https://github.com/mencelot/ffx-rtx.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "Path tracing for FINAL FANTASY X HD Remaster through RTX Remix: a 32-bit Direct3D 11 hook and a 64-bit Remix API host"
@@ -275,7 +245,6 @@
    "name": "mrpapa987-ffx-vr",
    "official": "mrpapa987/ffx-vr",
    "url": "https://github.com/mrpapa987/ffx-vr.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "A vibe-coded VR mod for the PC version of FFX HD Remaster"
@@ -284,7 +253,6 @@
    "name": "ricky-james-ffxcss",
    "official": "Ricky-James/FFXCSS",
    "url": "https://github.com/Ricky-James/FFXCSS.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "Final Fantasy X Cutscene Skip Mod [Obsolete]"
@@ -293,7 +261,6 @@
    "name": "roblesi-ffx-lsfg-fast-loads",
    "official": "roblesi/ffx-lsfg-fast-loads",
    "url": "https://github.com/roblesi/ffx-lsfg-fast-loads.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "Keep FFX HD Remaster at 120 FPS with lsfg-vk frame generation on Linux without ~10 s battle loads"
@@ -302,7 +269,6 @@
    "name": "theshro-ffx-true-break-damage-limit",
    "official": "TheShro/FFX-True-Break-Damage-Limit",
    "url": "https://github.com/TheShro/FFX-True-Break-Damage-Limit.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "GPL-3.0",
    "description": "Configurable Break Damage Limit for FFX HD Remaster"
@@ -311,7 +277,6 @@
    "name": "wanxtitanx-ffx-spira-reforged",
    "official": "WanxTitanx/ffx-spira-reforged",
    "url": "https://github.com/WanxTitanx/ffx-spira-reforged.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "GPL-3.0",
    "description": "Spira Reforged source and releases for Final Fantasy X HD"
@@ -320,7 +285,6 @@
    "name": "wwwroot-ffx-cutscene-skip-turbo",
    "official": "wwwroot/FFX-Cutscene-Skip-Turbo",
    "url": "https://github.com/wwwroot/FFX-Cutscene-Skip-Turbo.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "MIT",
    "description": "Fast-forward cutscenes & dialogues with 8.0x Turbo, instant intro logo skip, clean OSD badge, battle & movie protection, full controller/keyboard support, and an experimental 60 FPS presentation unlock!"
@@ -329,7 +293,6 @@
    "name": "xenusvale-seymour-reborn",
    "official": "XenusVale/seymour-reborn",
    "url": "https://github.com/XenusVale/seymour-reborn.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "A Final Fantasy X mod that replaces Yuna with Seymour."
@@ -338,7 +301,6 @@
    "name": "xenusvale-sin-reborn",
    "official": "XenusVale/sin-reborn",
    "url": "https://github.com/XenusVale/sin-reborn.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "A difficulty mod for Final Fantasy X."
@@ -347,7 +309,6 @@
    "name": "xenusvale-sin-unleashed",
    "official": "XenusVale/sin-unleashed",
    "url": "https://github.com/XenusVale/sin-unleashed.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "A Final Fantasy X mod suite that manages difficulty and can replace Kimahri with Seymour."
@@ -356,7 +317,6 @@
    "name": "yutamago-ffx-demaster",
    "official": "yutamago/ffx-demaster",
    "url": "https://github.com/yutamago/ffx-demaster.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": ""
@@ -365,7 +325,6 @@
    "name": "yutamago-ffx-mods",
    "official": "yutamago/ffx-mods",
    "url": "https://github.com/yutamago/ffx-mods.git",
-   "collection": "mods",
    "category": "mods",
    "licence": "None",
    "description": "All of Yutamago's Fahrenheit mods for Final Fantasy X HD Remaster: the PS2 mods (parts of the PS2 original, built from your own disc) and others"
@@ -374,7 +333,6 @@
    "name": "bitpatty-ffxrandomizer",
    "official": "BitPatty/FFXRandomizer",
    "url": "https://github.com/BitPatty/FFXRandomizer.git",
-   "collection": "mods",
    "category": "randomizers",
    "licence": "None",
    "description": "A save file randomizer for everyone's favorite game: Final Fantasy X HD Remaster"
@@ -383,7 +341,6 @@
    "name": "fenrir329-ffx-randomizer",
    "official": "Fenrir329/FFX-Randomizer",
    "url": "https://github.com/Fenrir329/FFX-Randomizer.git",
-   "collection": "mods",
    "category": "randomizers",
    "licence": "None",
    "description": "Copy and addons"
@@ -392,7 +349,6 @@
    "name": "shea093-ffx-2-remaster-randomizer",
    "official": "shea093/FFX-2-Remaster-Randomizer",
    "url": "https://github.com/shea093/FFX-2-Remaster-Randomizer.git",
-   "collection": "mods",
    "category": "randomizers",
    "licence": "None",
    "description": "Final Fantasy X-2 Randomizer / Hard Mode"
@@ -401,7 +357,6 @@
    "name": "ybadragon-ffx-randomizer",
    "official": "ybadragon/ffx-randomizer",
    "url": "https://github.com/ybadragon/ffx-randomizer.git",
-   "collection": "mods",
    "category": "randomizers",
    "licence": "MIT",
    "description": "One-click randomizer for FINAL FANTASY X HD (Steam). C# port of FFXRando with a dark WPF app, presets, seed history and JSON spoilers."
@@ -410,7 +365,6 @@
    "name": "deymon28-ffx-trans",
    "official": "deymon28/FFX-trans",
    "url": "https://github.com/deymon28/FFX-trans.git",
-   "collection": "mods",
    "category": "translations",
    "licence": "MIT",
    "description": "Offline Windows installer for the AlchemistLab Russian text translation of Final Fantasy X HD Remaster, with verified backups and restore."
@@ -419,7 +373,6 @@
    "name": "manoxande-ffx-2-traducao-pt-br",
    "official": "ManoXande/FFX-2-Traducao-PT-BR",
    "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR.git",
-   "collection": "mods",
    "category": "translations",
    "licence": "See project",
    "description": "Tradução PT-BR (não oficial) do FINAL FANTASY X-2 HD Remaster — Windows e Steam Deck"
@@ -428,7 +381,6 @@
    "name": "wanxtitanx-ffx-translation-ptbr",
    "official": "WanxTitanx/ffx-translation-ptbr",
    "url": "https://github.com/WanxTitanx/ffx-translation-ptbr.git",
-   "collection": "mods",
    "category": "translations",
    "licence": "See project",
    "description": "Brazilian Portuguese text translation for Final Fantasy X HD Remaster. Separate Hooks language pack and Launcher FMX distribution."
@@ -437,7 +389,6 @@
    "name": "alvops-ffx-wayland-lightning-dodger-x2speed",
    "official": "AlvOps/ffx-wayland-lightning-dodger-x2speed",
    "url": "https://github.com/AlvOps/ffx-wayland-lightning-dodger-x2speed.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "MIT",
    "description": "A high-performance, low-latency auto lightning dodger for Final Fantasy X HD Remaster on Linux/Wayland. Leverages grim for raw pixel polling and evdev (uinput) to bypass Proton's input layer. Supports x2 game speed."
@@ -446,7 +397,6 @@
    "name": "aurasphere-ffx-thunder-dodger",
    "official": "aurasphere/ffx-thunder-dodger",
    "url": "https://github.com/aurasphere/ffx-thunder-dodger.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "MIT",
    "description": "Application for automatically dodging thunders in FFX."
@@ -455,7 +405,6 @@
    "name": "carlos026-ffxtrainer",
    "official": "carlos026/ffxTrainer",
    "url": "https://github.com/carlos026/ffxTrainer.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "None",
    "description": ""
@@ -464,7 +413,6 @@
    "name": "dsabre-ffx-lighting-dodger",
    "official": "dsabre/ffx-lighting-dodger",
    "url": "https://github.com/dsabre/ffx-lighting-dodger.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "None",
    "description": "Final Fantasy X Thunder Plains lighting dodger."
@@ -473,7 +421,6 @@
    "name": "fniss-ffxlightningdodge",
    "official": "Fniss/FFXLightningDodge",
    "url": "https://github.com/Fniss/FFXLightningDodge.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "None",
    "description": "A brute force solution on how to dodge 200+ lightning bolts in Final fantasy X HD Remaster"
@@ -482,7 +429,6 @@
    "name": "kaldaien-farplane",
    "official": "Kaldaien/Farplane",
    "url": "https://github.com/Kaldaien/Farplane.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "None",
    "description": "A memory editing suite for Final Fantasy X/X-2 HD Remaster"
@@ -491,7 +437,6 @@
    "name": "philiparmstead-ffx-trainer",
    "official": "PhilipArmstead/FFX-Trainer",
    "url": "https://github.com/PhilipArmstead/FFX-Trainer.git",
-   "collection": "mods",
    "category": "trainers",
    "licence": "GPL-3.0",
    "description": "A collection of cheats for Final Fantasy X on Steam."
@@ -500,7 +445,6 @@
    "name": "bitpatty-ffx-checksum-repair-tool",
    "official": "BitPatty/ffx-checksum-repair-tool",
    "url": "https://github.com/BitPatty/ffx-checksum-repair-tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "AGPL-3.0",
    "description": "Repairs checksums of corrupted Final Fantasy X (HD-Remaster) save files"
@@ -509,7 +453,6 @@
    "name": "bplu4t2f-ffx-save-editor",
    "official": "bplu4t2f/ffx-save-editor",
    "url": "https://github.com/bplu4t2f/ffx-save-editor.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "Final Fantasy X save editor (browser based)"
@@ -518,7 +461,6 @@
    "name": "cheyckhildebrand-spira-modifier",
    "official": "CheyckHildebrand/Spira-Modifier",
    "url": "https://github.com/CheyckHildebrand/Spira-Modifier.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "GPL-3.0",
    "description": "Bilingual modding tool for Final Fantasy X HD Remaster."
@@ -527,7 +469,6 @@
    "name": "das-misc-ffx-hd-save-editor",
    "official": "Das_Misc/FFX_HD_Save_Editor",
    "url": "https://gitlab.com/Das_Misc/FFX_HD_Save_Editor.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "See project",
    "description": ""
@@ -536,7 +477,6 @@
    "name": "evelyntsmg-fh-tools-atelier",
    "official": "EvelynTSMG/fh-tools-atelier",
    "url": "https://github.com/EvelynTSMG/fh-tools-atelier.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "Fahrenheit ATEL Compiler"
@@ -545,7 +485,6 @@
    "name": "evelyntsmg-fh-tools-step",
    "official": "EvelynTSMG/fh-tools-step",
    "url": "https://github.com/EvelynTSMG/fh-tools-step.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "A symbol table parser used to generate Fahrenheit call delegates."
@@ -554,7 +493,6 @@
    "name": "fahrenheit-crew-fh-mods-template",
    "official": "fahrenheit-crew/fh-mods-template",
    "url": "https://github.com/fahrenheit-crew/fh-mods-template.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "A mod template for Fahrenheit, the mod framework for FF X/X-2 HD."
@@ -563,7 +501,6 @@
    "name": "ffgriever-dds-phyre-tool",
    "official": "ffgriever/dds-phyre-tool",
    "url": "https://gitlab.com/ffgriever/dds-phyre-tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "See project",
    "description": ""
@@ -572,7 +509,6 @@
    "name": "heartlessseph-ffx-ebp-model-replacer",
    "official": "HeartlessSeph/FFX_EBP_Model_Replacer",
    "url": "https://github.com/HeartlessSeph/FFX_EBP_Model_Replacer.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "A simple tool to swap out models in the script (ebp) files of FFX/FFX-2."
@@ -581,7 +517,6 @@
    "name": "heartlessseph-ffx2-010-templates",
    "official": "HeartlessSeph/FFX2-010-Templates",
    "url": "https://github.com/HeartlessSeph/FFX2-010-Templates.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "A collection of 010 Editor templates for Final Fantasy X-2"
@@ -590,7 +525,6 @@
    "name": "jshethbright-ffxperfected",
    "official": "jshethbright/FFXPerfected",
    "url": "https://github.com/jshethbright/FFXPerfected.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "Spoiler-free Windows Steam setup guide for a modded Final Fantasy X HD Remaster"
@@ -599,7 +533,6 @@
    "name": "kaldaien-vbfextract",
    "official": "Kaldaien/VBFExtract",
    "url": "https://github.com/Kaldaien/VBFExtract.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "A tool to extract files from Final Fantasy X/X-2 HD Remaster on Steam"
@@ -608,7 +541,6 @@
    "name": "karifean-ffxdataparser",
    "official": "Karifean/FFXDataParser",
    "url": "https://github.com/Karifean/FFXDataParser.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": ""
@@ -617,7 +549,6 @@
    "name": "michivi-vbf-fs",
    "official": "michivi/vbf-fs",
    "url": "https://github.com/michivi/vbf-fs.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "BSD-3-Clause",
    "description": "Tools for VBF archive file manipulation."
@@ -626,7 +557,6 @@
    "name": "nathan771-ffx-2-binary-editor",
    "official": "Nathan771/FFX-2_binary_editor",
    "url": "https://github.com/Nathan771/FFX-2_binary_editor.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "Ferramenta para extração e injeção de textos nos arquivos binários de Final Fantasy X-2 (HD Remaster) . Desenvolvida para o projeto de tradução PT-BR"
@@ -635,7 +565,6 @@
    "name": "nfgodin-ffx-ai-tool",
    "official": "NfgOdin/FFX_AI_Tool",
    "url": "https://github.com/NfgOdin/FFX_AI_Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": ""
@@ -644,7 +573,6 @@
    "name": "nfgodin-ffx-audio-tool",
    "official": "NfgOdin/FFX_Audio_Tool",
    "url": "https://github.com/NfgOdin/FFX_Audio_Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": ""
@@ -653,7 +581,6 @@
    "name": "nfgodin-ffx-phyre-tool",
    "official": "NfgOdin/FFX-Phyre-Tool",
    "url": "https://github.com/NfgOdin/FFX-Phyre-Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "A clean, modern, utility to seamlessly extract and repack 3D models and textures for Final Fantasy X/X-2 HD Remaster using the modern glTF 2.0 standard."
@@ -662,7 +589,6 @@
    "name": "nfgodin-ffx-shop-tool",
    "official": "NfgOdin/FFX_Shop_Tool",
    "url": "https://github.com/NfgOdin/FFX_Shop_Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": ""
@@ -671,7 +597,6 @@
    "name": "nfgodin-ffx-sphere-grid-tool",
    "official": "NfgOdin/FFX_Sphere_Grid_Tool",
    "url": "https://github.com/NfgOdin/FFX_Sphere_Grid_Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": ""
@@ -680,7 +605,6 @@
    "name": "nfgodin-spira-text-tool",
    "official": "NfgOdin/Spira_Text_Tool",
    "url": "https://github.com/NfgOdin/Spira_Text_Tool.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": ""
@@ -689,7 +613,6 @@
    "name": "osdanova-ffxprojecteditor",
    "official": "osdanova/FFXProjectEditor",
    "url": "https://github.com/osdanova/FFXProjectEditor.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": ""
@@ -698,7 +621,6 @@
    "name": "pika15959-blitzball-editor-workinprogress",
    "official": "Pika15959/Blitzball_Editor_workInProgress",
    "url": "https://github.com/Pika15959/Blitzball_Editor_workInProgress.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "Let's you modify the player growth curves, and player levels in save files; effectively stat editting."
@@ -707,7 +629,6 @@
    "name": "roblesi-ffx-steamos-setup",
    "official": "roblesi/ffx-steamos-setup",
    "url": "https://github.com/roblesi/ffx-steamos-setup.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "Claude Code playbook to reproduce a modded FFX HD Remaster (textures, cutscenes, 120 FPS frame gen, fast loads) on SteamOS-style Linux"
@@ -716,7 +637,6 @@
    "name": "the1corrupted-ffx-save-editor-all-platform",
    "official": "the1corrupted/ffx-save-editor-all-platform",
    "url": "https://github.com/the1corrupted/ffx-save-editor-all-platform.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "Apache-2.0",
    "description": "A rust-based rewrite of a Final Fantasy X save editor with emphasis on the HD Remaster and steam version"
@@ -725,7 +645,6 @@
    "name": "trowgundam-untitled-project-x-config",
    "official": "trowgundam/Untitled-Project-X-Config",
    "url": "https://github.com/trowgundam/Untitled-Project-X-Config.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "Configuration Utility for Kaldaien's Untitled Project X."
@@ -734,7 +653,6 @@
    "name": "wanxtitanx-ffx-editor-releases",
    "official": "WanxTitanx/ffx-editor-releases",
    "url": "https://github.com/WanxTitanx/ffx-editor-releases.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "GPL-3.0",
    "description": "Official binary downloads for Spira Reforge Studio / FFX Editor."
@@ -743,7 +661,6 @@
    "name": "wanxtitanx-ffx-magic-re",
    "official": "WanxTitanx/ffx-magic-re",
    "url": "https://github.com/WanxTitanx/ffx-magic-re.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": ""
@@ -752,7 +669,6 @@
    "name": "xenusvale-ffx-decompression-project",
    "official": "XenusVale/ffx-decompression-project",
    "url": "https://github.com/XenusVale/ffx-decompression-project.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "None",
    "description": "A tool for compressing and decompressing files related to Final Fantasy X."
@@ -761,7 +677,6 @@
    "name": "yutamago-ffx-atel-sharp",
    "official": "yutamago/ffx-atel-sharp",
    "url": "https://github.com/yutamago/ffx-atel-sharp.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "Atel#: FFX's event and battle scripts in C#"
@@ -770,7 +685,6 @@
    "name": "yutamago-ffx-mod-skills",
    "official": "yutamago/ffx-mod-skills",
    "url": "https://github.com/yutamago/ffx-mod-skills.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "MIT",
    "description": "Skills for AI coding agents making Final Fantasy X/X-2 HD mods with the Fahrenheit framework (unofficial)"
@@ -779,82 +693,9 @@
    "name": "yutamago-ffx-music-studio",
    "official": "yutamago/ffx-music-studio",
    "url": "https://github.com/yutamago/ffx-music-studio.git",
-   "collection": "mods",
    "category": "tools",
    "licence": "See project",
    "description": "Player and editor for the PS2 music of your own Final Fantasy X disc, with MIDI/SoundFont export for DAWs"
-  },
-  {
-   "name": "alainlacroix102-dressphere",
-   "official": "alainlacroix102/Dressphere",
-   "url": "https://github.com/alainlacroix102/Dressphere.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "None",
-   "description": "Final Fantasy X-2 (PS2) decompilation"
-  },
-  {
-   "name": "clankercode-ffx-unity",
-   "official": "clankercode/ffx-unity",
-   "url": "https://github.com/clankercode/ffx-unity.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "Unlicense",
-   "description": "A Unity front end for FINAL FANTASY X that runs on your own copy of the game: modern renderer, 100+ fps, new UI, Lua mods. No game data included."
-  },
-  {
-   "name": "finalpantasy-ffx-rust",
-   "official": "finalpantasy/ffx-rust",
-   "url": "https://github.com/finalpantasy/ffx-rust.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "Apache-2.0",
-   "description": "Final Fantasy X in Rust: a 64-bit PC port of the FFX HD Remaster rebuilt from the original game, checked frame for frame against it, with an FPS unlock, fixes, VR and full modding tools. Bring your own Steam copy."
-  },
-  {
-   "name": "finalpantasy-sin-and-spira-recomp",
-   "official": "finalpantasy/sin-and-spira-recomp",
-   "url": "https://github.com/finalpantasy/sin-and-spira-recomp.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "None",
-   "description": "Windows x64 recompilation research for Final Fantasy X HD on Steam, with Direct3D 12, Vulkan, frame timing, and save-format tests."
-  },
-  {
-   "name": "khasinski-final-fantasy-x-decomp",
-   "official": "khasinski/final-fantasy-x-decomp",
-   "url": "https://github.com/khasinski/final-fantasy-x-decomp.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "MIT",
-   "description": "Byte-matching decompilation of Final Fantasy X (PlayStation 2, PAL SCES_504.90)"
-  },
-  {
-   "name": "squall1904-ffx-recomp",
-   "official": "Squall1904/ffx-recomp",
-   "url": "https://github.com/Squall1904/ffx-recomp.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "See project",
-   "description": "Native PC port of Final Fantasy X (PS2, European/International, all five languages: English, French, German, Italian, Spanish), built from your own disc. No game files included."
-  },
-  {
-   "name": "yutamago-ffx-rust",
-   "official": "yutamago/ffx-rust",
-   "url": "https://github.com/yutamago/ffx-rust.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "Apache-2.0",
-   "description": "Final Fantasy X rewritten in Rust"
-  },
-  {
-   "name": "yutamago-gd-ffx",
-   "official": "yutamago/gd-ffx",
-   "url": "https://github.com/yutamago/gd-ffx.git",
-   "collection": "remakes",
-   "category": "remakes",
-   "licence": "Apache-2.0",
-   "description": "Godot 4 frontend for ffx-rust: a community remake of FINAL FANTASY X on the player's own game copy"
   }
  ]
 }

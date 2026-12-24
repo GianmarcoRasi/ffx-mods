@@ -5,7 +5,8 @@ A collection of mods and modding tools for the Final Fantasy X/X-2 HD Remaster, 
 - **87 projects** from GitHub and GitLab in `mods/`, each a git submodule pinned to the version collected. They belong to their authors, under their own licences.
 - **A list of 134 release files**, the newest release of each project that has one. They aren't kept here: `scripts/fetch_releases.py` downloads a project's into `releases/`, which git ignores.
 - **[282 Nexus Mods entries](catalogue/nexus.md)**, as a catalogue with links. The files themselves need a Nexus account.
-- **8 fan remakes and engine ports**, listed at the end. Each is a repository of its own in `ffx-remakes`, next to this one.
+
+Fan remakes and engine ports are in a repository of their own, `ffx-remakes`.
 
 ## Names and updates
 
@@ -17,11 +18,11 @@ python scripts/update.py --apply          # fetch the new versions
 python scripts/fetch_releases.py NAME     # download a project's release files, or --all
 ```
 
-`--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> mods/<name>` if it's a mod.
+`--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> mods/<name>`.
 
 ## Before installing anything
 
-- Windows Defender found no threats in the projects, remakes or release files on 2026-12-24. That lowers the risk but doesn't prove they are safe, and it doesn't cover later updates. Nothing here has been run or tested, and almost none of the programs are signed by their authors.
+- Windows Defender found no threats in the projects or release files on 2026-12-24. That lowers the risk but doesn't prove they are safe, and it doesn't cover later updates. Nothing here has been run or tested, and almost none of the programs are signed by their authors.
 - The mods can't all be installed together, so choose one loader first. Fahrenheit's [compatibility guide](mods/fahrenheit-crew-fahrenheit/docs/guides/guide-compat.md) covers Untitled Project X (UnX) and ffgriever's External File Loader, whose mods can usually be converted to Fahrenheit's format.
 - "None" under Licence means GitHub recognises no licence. Ask the author before passing those files on.
 
@@ -32,7 +33,7 @@ git -c core.longpaths=true submodule update --init --depth 1 --jobs 8
 python scripts/update.py --apply
 ```
 
-The second command also clones the remakes, and moves every project to its newest version.
+The second command moves every project to its newest version.
 
 ## Loaders and mod managers
 
@@ -150,16 +151,3 @@ The second command also clones the remakes, and moves every project to its newes
 | [yutamago-ffx-atel-sharp](mods/yutamago-ffx-atel-sharp) | [yutamago/ffx-atel-sharp](https://github.com/yutamago/ffx-atel-sharp) | MIT | v0.1.0-alpha.1 (4) | Atel#: FFX's event and battle scripts in C# |
 | [yutamago-ffx-mod-skills](mods/yutamago-ffx-mod-skills) | [yutamago/ffx-mod-skills](https://github.com/yutamago/ffx-mod-skills) | MIT |  | Skills for AI coding agents making Final Fantasy X/X-2 HD mods with the Fahrenheit framework (unofficial) |
 | [yutamago-ffx-music-studio](mods/yutamago-ffx-music-studio) | [yutamago/ffx-music-studio](https://github.com/yutamago/ffx-music-studio) | See project |  | Player and editor for the PS2 music of your own Final Fantasy X disc, with MIDI/SoundFont export for DAWs |
-
-## Fan remakes and engine ports
-
-| Folder in `ffx-remakes` | Official name | Licence | Description |
-|---|---|---|---|
-| alainlacroix102-dressphere | [alainlacroix102/Dressphere](https://github.com/alainlacroix102/Dressphere) | None | Final Fantasy X-2 (PS2) decompilation |
-| clankercode-ffx-unity | [clankercode/ffx-unity](https://github.com/clankercode/ffx-unity) | Unlicense | A Unity front end for FINAL FANTASY X that runs on your own copy of the game: modern renderer, 100+ fps, new UI, Lua mods. No game data included. |
-| finalpantasy-ffx-rust | [finalpantasy/ffx-rust](https://github.com/finalpantasy/ffx-rust) | Apache-2.0 | Final Fantasy X in Rust: a 64-bit PC port of the FFX HD Remaster rebuilt from the original game, checked frame for frame against it, with an FPS unlock, fixes, VR and full modding tools. Bring your own Steam copy. |
-| finalpantasy-sin-and-spira-recomp | [finalpantasy/sin-and-spira-recomp](https://github.com/finalpantasy/sin-and-spira-recomp) | None | Windows x64 recompilation research for Final Fantasy X HD on Steam, with Direct3D 12, Vulkan, frame timing, and save-format tests. |
-| khasinski-final-fantasy-x-decomp | [khasinski/final-fantasy-x-decomp](https://github.com/khasinski/final-fantasy-x-decomp) | MIT | Byte-matching decompilation of Final Fantasy X (PlayStation 2, PAL SCES_504.90) |
-| squall1904-ffx-recomp | [Squall1904/ffx-recomp](https://github.com/Squall1904/ffx-recomp) | See project | Native PC port of Final Fantasy X (PS2, European/International, all five languages: English, French, German, Italian, Spanish), built from your own disc. No game files included. |
-| yutamago-ffx-rust | [yutamago/ffx-rust](https://github.com/yutamago/ffx-rust) | Apache-2.0 | Final Fantasy X rewritten in Rust |
-| yutamago-gd-ffx | [yutamago/gd-ffx](https://github.com/yutamago/gd-ffx) | Apache-2.0 | Godot 4 frontend for ffx-rust: a community remake of FINAL FANTASY X on the player's own game copy |

@@ -44,18 +44,12 @@ def move(p, state, newest):
     path = folder(p)
     try:
         if state == "missing":
-            shallow = ["--depth", "1"] if p["collection"] == "mods" else []
-            run("git", "clone", "-q", "-c", "core.longpaths=true", *shallow, p["url"], str(path))
+            run("git", "clone", "-q", "-c", "core.longpaths=true", "--depth", "1", p["url"], str(path))
             return "cloned"
         if git(path, "status", "--porcelain", "--untracked-files=no"):
             return "SKIPPED, it has local changes"
-        if p["collection"] == "mods":
-            git(path, "fetch", "-q", "--depth", "1", "origin", newest)
-            git(path, "checkout", "-q", "--detach", newest)
-        else:
-            git(path, "pull", "-q", "--ff-only")
-            if (path / ".gitmodules").exists():
-                git(path, "submodule", "update", "--init", "--depth", "1")
+        git(path, "fetch", "-q", "--depth", "1", "origin", newest)
+        git(path, "checkout", "-q", "--detach", newest)
         return "updated"
     except RuntimeError as e:
         return f"ERROR {e}"
@@ -63,7 +57,7 @@ def move(p, state, newest):
 
 def releases(p):
     """The newest release's files, or None if they couldn't be read."""
-    if p["collection"] != "mods" or "github.com" not in p["url"]:
+    if "github.com" not in p["url"]:
         return []
     try:
         found = json.loads(run("gh", "api", f"repos/{p['official']}/releases?per_page=1"))
