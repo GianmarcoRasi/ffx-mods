@@ -5,8 +5,8 @@
     python scripts/update.py --apply NAME ...   only these (our name or the official one)
 
 --apply also clones a registered project that is missing, refreshes catalogue/releases.json and rewrites
-README.md. It never commits, and it skips a project that has local changes. scripts/fetch_releases.py
-downloads release files. Reading releases needs the GitHub command line tool (gh), signed in.
+README.md. It never commits, and it skips a project that has local changes. scripts/fetch_mods.py
+then downloads new files into mods/. Reading releases needs the GitHub command line tool (gh), signed in.
 """
 import argparse, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -65,7 +65,7 @@ def releases(p):
         print(f"ERROR releases of {p['name']}: {e}")
         return None
     return [{"project": p["name"], "tag": r["tag_name"], "published": r["published_at"], "name": a["name"],
-             "size": a["size"], "url": a["browser_download_url"]} for r in found for a in r["assets"]]
+             "size": a["size"], "sha256": (a.get("digest") or "").removeprefix("sha256:") or None, "url": a["browser_download_url"]} for r in found for a in r["assets"]]
 
 
 def main():
