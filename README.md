@@ -2,14 +2,14 @@
 
 A collection of mods and modding tools for the Final Fantasy X/X-2 HD Remaster, started on 2026-12-24.
 
-- **87 projects** from GitHub and GitLab, each a git submodule pinned to the version collected. They belong to their authors, under their own licences.
+- **87 projects** from GitHub and GitLab in `mods/`, each a git submodule pinned to the version collected. They belong to their authors, under their own licences.
 - **134 release files**, the newest release of each project that has one. They're in `releases/`, which git ignores.
 - **[282 Nexus Mods entries](catalogue/nexus.md)**, as a catalogue with links. The files themselves need a Nexus account.
 - **8 fan remakes and engine ports**, listed at the end. Each is a repository of its own in `ffx-remakes`, next to this one.
 
 ## Names and updates
 
-Every folder is named `author-name`, in lowercase with hyphens. [registry.json](registry.json) links each of those names to the official one and its address.
+Every folder is named `author-name`, in lowercase with hyphens. [registry.json](registry.json) links each of those names to the official one, its address and its category (loader, mod, tool and so on).
 
 ```
 python scripts/update.py                  # what has a newer version
@@ -17,12 +17,12 @@ python scripts/update.py --apply          # fetch the new versions
 python scripts/fetch_releases.py          # download new release files
 ```
 
-`--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> <category>/<name>` if it's a mod.
+`--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> mods/<name>` if it's a mod.
 
 ## Before installing anything
 
 - Windows Defender found no threats in the projects, remakes or release files on 2026-12-24. That lowers the risk but doesn't prove they are safe, and it doesn't cover later updates. Nothing here has been run or tested, and almost none of the programs are signed by their authors.
-- The mods can't all be installed together, so choose one loader first. Fahrenheit's [compatibility guide](loaders/fahrenheit-crew-fahrenheit/docs/guides/guide-compat.md) covers Untitled Project X (UnX) and ffgriever's External File Loader, whose mods can usually be converted to Fahrenheit's format.
+- The mods can't all be installed together, so choose one loader first. Fahrenheit's [compatibility guide](mods/fahrenheit-crew-fahrenheit/docs/guides/guide-compat.md) covers Untitled Project X (UnX) and ffgriever's External File Loader, whose mods can usually be converted to Fahrenheit's format.
 - "None" under Licence means GitHub recognises no licence. Ask the author before passing those files on.
 
 ## Getting everything on another PC
@@ -39,12 +39,12 @@ The second command also clones the remakes, and moves every project to its newes
 
 | Folder | Official name | Licence | Release | Description |
 |---|---|---|---|---|
-| [fahrenheit-crew-fahrenheit](loaders/fahrenheit-crew-fahrenheit) | [fahrenheit-crew/fahrenheit](https://github.com/fahrenheit-crew/fahrenheit) | LGPL-3.0 | v1.1.0 (2) | The reverse-engineering project and mod framework for the Final Fantasy X/X-2 HD Remasters. |
-| [ffgriever-ffx-x-2-hd-external-file-loader](loaders/ffgriever-ffx-x-2-hd-external-file-loader) | [ffgriever/ffx-x-2-hd-external-file-loader](https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader) | See project |  |  |
-| [nfgodin-spira-mod-manager](loaders/nfgodin-spira-mod-manager) | [NfgOdin/Spira_Mod_Manager](https://github.com/NfgOdin/Spira_Mod_Manager) | None | v3.3.2 (1) | A clean, fast, and secure standalone mod manager for Final Fantasy X / X-2 HD Remaster (Steam) |
-| [wanxtitanx-ffx-external-file-loader](loaders/wanxtitanx-ffx-external-file-loader) | [WanxTitanx/ffx-external-file-loader](https://github.com/WanxTitanx/ffx-external-file-loader) | BSD-2-Clause | v1.1.3-steam-20261001.1 (3) | BSD-2-Clause compatibility fork of ffgriever's FFX/X-2 external file loader for Steam BuildID 25501027 |
-| [wanxtitanx-ffx-mod-hooks](loaders/wanxtitanx-ffx-mod-hooks) | [WanxTitanx/ffx-mod-hooks](https://github.com/WanxTitanx/ffx-mod-hooks) | None | v0.9.0-beta.2 (2) | FFX Mod Hooks — DLL downloads, release packages and release notes. BETA. |
-| [wanxtitanx-ffx-mod-launcher-releases](loaders/wanxtitanx-ffx-mod-launcher-releases) | [WanxTitanx/ffx-mod-launcher-releases](https://github.com/WanxTitanx/ffx-mod-launcher-releases) | See project | v1.0.20 (12) | Official public downloads for the free FFX Mod Launcher |
+| [fahrenheit-crew-fahrenheit](mods/fahrenheit-crew-fahrenheit) | [fahrenheit-crew/fahrenheit](https://github.com/fahrenheit-crew/fahrenheit) | LGPL-3.0 | v1.1.0 (2) | The reverse-engineering project and mod framework for the Final Fantasy X/X-2 HD Remasters. |
+| [ffgriever-ffx-x-2-hd-external-file-loader](mods/ffgriever-ffx-x-2-hd-external-file-loader) | [ffgriever/ffx-x-2-hd-external-file-loader](https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader) | See project |  |  |
+| [nfgodin-spira-mod-manager](mods/nfgodin-spira-mod-manager) | [NfgOdin/Spira_Mod_Manager](https://github.com/NfgOdin/Spira_Mod_Manager) | None | v3.3.2 (1) | A clean, fast, and secure standalone mod manager for Final Fantasy X / X-2 HD Remaster (Steam) |
+| [wanxtitanx-ffx-external-file-loader](mods/wanxtitanx-ffx-external-file-loader) | [WanxTitanx/ffx-external-file-loader](https://github.com/WanxTitanx/ffx-external-file-loader) | BSD-2-Clause | v1.1.3-steam-20261001.1 (3) | BSD-2-Clause compatibility fork of ffgriever's FFX/X-2 external file loader for Steam BuildID 25501027 |
+| [wanxtitanx-ffx-mod-hooks](mods/wanxtitanx-ffx-mod-hooks) | [WanxTitanx/ffx-mod-hooks](https://github.com/WanxTitanx/ffx-mod-hooks) | None | v0.9.0-beta.2 (2) | FFX Mod Hooks — DLL downloads, release packages and release notes. BETA. |
+| [wanxtitanx-ffx-mod-launcher-releases](mods/wanxtitanx-ffx-mod-launcher-releases) | [WanxTitanx/ffx-mod-launcher-releases](https://github.com/WanxTitanx/ffx-mod-launcher-releases) | See project | v1.0.20 (12) | Official public downloads for the free FFX Mod Launcher |
 
 ## Mods
 
@@ -90,67 +90,67 @@ The second command also clones the remakes, and moves every project to its newes
 
 | Folder | Official name | Licence | Release | Description |
 |---|---|---|---|---|
-| [bitpatty-ffxrandomizer](randomizers/bitpatty-ffxrandomizer) | [BitPatty/FFXRandomizer](https://github.com/BitPatty/FFXRandomizer) | None |  | A save file randomizer for everyone's favorite game: Final Fantasy X HD Remaster |
-| [fenrir329-ffx-randomizer](randomizers/fenrir329-ffx-randomizer) | [Fenrir329/FFX-Randomizer](https://github.com/Fenrir329/FFX-Randomizer) | None |  | Copy and addons |
-| [shea093-ffx-2-remaster-randomizer](randomizers/shea093-ffx-2-remaster-randomizer) | [shea093/FFX-2-Remaster-Randomizer](https://github.com/shea093/FFX-2-Remaster-Randomizer) | None | 0.1.51 (1) | Final Fantasy X-2 Randomizer / Hard Mode |
-| [ybadragon-ffx-randomizer](randomizers/ybadragon-ffx-randomizer) | [ybadragon/ffx-randomizer](https://github.com/ybadragon/ffx-randomizer) | MIT | v0.3.1 (1) | One-click randomizer for FINAL FANTASY X HD (Steam). C# port of FFXRando with a dark WPF app, presets, seed history and JSON spoilers. |
+| [bitpatty-ffxrandomizer](mods/bitpatty-ffxrandomizer) | [BitPatty/FFXRandomizer](https://github.com/BitPatty/FFXRandomizer) | None |  | A save file randomizer for everyone's favorite game: Final Fantasy X HD Remaster |
+| [fenrir329-ffx-randomizer](mods/fenrir329-ffx-randomizer) | [Fenrir329/FFX-Randomizer](https://github.com/Fenrir329/FFX-Randomizer) | None |  | Copy and addons |
+| [shea093-ffx-2-remaster-randomizer](mods/shea093-ffx-2-remaster-randomizer) | [shea093/FFX-2-Remaster-Randomizer](https://github.com/shea093/FFX-2-Remaster-Randomizer) | None | 0.1.51 (1) | Final Fantasy X-2 Randomizer / Hard Mode |
+| [ybadragon-ffx-randomizer](mods/ybadragon-ffx-randomizer) | [ybadragon/ffx-randomizer](https://github.com/ybadragon/ffx-randomizer) | MIT | v0.3.1 (1) | One-click randomizer for FINAL FANTASY X HD (Steam). C# port of FFXRando with a dark WPF app, presets, seed history and JSON spoilers. |
 
 ## Translations
 
 | Folder | Official name | Licence | Release | Description |
 |---|---|---|---|---|
-| [deymon28-ffx-trans](translations/deymon28-ffx-trans) | [deymon28/FFX-trans](https://github.com/deymon28/FFX-trans) | MIT | v1.0.0 (2) | Offline Windows installer for the AlchemistLab Russian text translation of Final Fantasy X HD Remaster, with verified backups and restore. |
-| [manoxande-ffx-2-traducao-pt-br](translations/manoxande-ffx-2-traducao-pt-br) | [ManoXande/FFX-2-Traducao-PT-BR](https://github.com/ManoXande/FFX-2-Traducao-PT-BR) | See project | v1.2 (3) | Tradução PT-BR (não oficial) do FINAL FANTASY X-2 HD Remaster — Windows e Steam Deck |
-| [wanxtitanx-ffx-translation-ptbr](translations/wanxtitanx-ffx-translation-ptbr) | [WanxTitanx/ffx-translation-ptbr](https://github.com/WanxTitanx/ffx-translation-ptbr) | See project | v0.2.0-beta.1 (7) | Brazilian Portuguese text translation for Final Fantasy X HD Remaster. Separate Hooks language pack and Launcher FMX distribution. |
+| [deymon28-ffx-trans](mods/deymon28-ffx-trans) | [deymon28/FFX-trans](https://github.com/deymon28/FFX-trans) | MIT | v1.0.0 (2) | Offline Windows installer for the AlchemistLab Russian text translation of Final Fantasy X HD Remaster, with verified backups and restore. |
+| [manoxande-ffx-2-traducao-pt-br](mods/manoxande-ffx-2-traducao-pt-br) | [ManoXande/FFX-2-Traducao-PT-BR](https://github.com/ManoXande/FFX-2-Traducao-PT-BR) | See project | v1.2 (3) | Tradução PT-BR (não oficial) do FINAL FANTASY X-2 HD Remaster — Windows e Steam Deck |
+| [wanxtitanx-ffx-translation-ptbr](mods/wanxtitanx-ffx-translation-ptbr) | [WanxTitanx/ffx-translation-ptbr](https://github.com/WanxTitanx/ffx-translation-ptbr) | See project | v0.2.0-beta.1 (7) | Brazilian Portuguese text translation for Final Fantasy X HD Remaster. Separate Hooks language pack and Launcher FMX distribution. |
 
 ## Trainers and minigame helpers
 
 | Folder | Official name | Licence | Release | Description |
 |---|---|---|---|---|
-| [alvops-ffx-wayland-lightning-dodger-x2speed](trainers/alvops-ffx-wayland-lightning-dodger-x2speed) | [AlvOps/ffx-wayland-lightning-dodger-x2speed](https://github.com/AlvOps/ffx-wayland-lightning-dodger-x2speed) | MIT |  | A high-performance, low-latency auto lightning dodger for Final Fantasy X HD Remaster on Linux/Wayland. Leverages grim for raw pixel polling and evdev (uinput) to bypass Proton's input layer. Supports x2 game speed. |
-| [aurasphere-ffx-thunder-dodger](trainers/aurasphere-ffx-thunder-dodger) | [aurasphere/ffx-thunder-dodger](https://github.com/aurasphere/ffx-thunder-dodger) | MIT |  | Application for automatically dodging thunders in FFX. |
-| [carlos026-ffxtrainer](trainers/carlos026-ffxtrainer) | [carlos026/ffxTrainer](https://github.com/carlos026/ffxTrainer) | None |  |  |
-| [dsabre-ffx-lighting-dodger](trainers/dsabre-ffx-lighting-dodger) | [dsabre/ffx-lighting-dodger](https://github.com/dsabre/ffx-lighting-dodger) | None |  | Final Fantasy X Thunder Plains lighting dodger. |
-| [fniss-ffxlightningdodge](trainers/fniss-ffxlightningdodge) | [Fniss/FFXLightningDodge](https://github.com/Fniss/FFXLightningDodge) | None |  | A brute force solution on how to dodge 200+ lightning bolts in Final fantasy X HD Remaster |
-| [kaldaien-farplane](trainers/kaldaien-farplane) | [Kaldaien/Farplane](https://github.com/Kaldaien/Farplane) | None |  | A memory editing suite for Final Fantasy X/X-2 HD Remaster |
-| [philiparmstead-ffx-trainer](trainers/philiparmstead-ffx-trainer) | [PhilipArmstead/FFX-Trainer](https://github.com/PhilipArmstead/FFX-Trainer) | GPL-3.0 | v0.9.0 (1) | A collection of cheats for Final Fantasy X on Steam. |
+| [alvops-ffx-wayland-lightning-dodger-x2speed](mods/alvops-ffx-wayland-lightning-dodger-x2speed) | [AlvOps/ffx-wayland-lightning-dodger-x2speed](https://github.com/AlvOps/ffx-wayland-lightning-dodger-x2speed) | MIT |  | A high-performance, low-latency auto lightning dodger for Final Fantasy X HD Remaster on Linux/Wayland. Leverages grim for raw pixel polling and evdev (uinput) to bypass Proton's input layer. Supports x2 game speed. |
+| [aurasphere-ffx-thunder-dodger](mods/aurasphere-ffx-thunder-dodger) | [aurasphere/ffx-thunder-dodger](https://github.com/aurasphere/ffx-thunder-dodger) | MIT |  | Application for automatically dodging thunders in FFX. |
+| [carlos026-ffxtrainer](mods/carlos026-ffxtrainer) | [carlos026/ffxTrainer](https://github.com/carlos026/ffxTrainer) | None |  |  |
+| [dsabre-ffx-lighting-dodger](mods/dsabre-ffx-lighting-dodger) | [dsabre/ffx-lighting-dodger](https://github.com/dsabre/ffx-lighting-dodger) | None |  | Final Fantasy X Thunder Plains lighting dodger. |
+| [fniss-ffxlightningdodge](mods/fniss-ffxlightningdodge) | [Fniss/FFXLightningDodge](https://github.com/Fniss/FFXLightningDodge) | None |  | A brute force solution on how to dodge 200+ lightning bolts in Final fantasy X HD Remaster |
+| [kaldaien-farplane](mods/kaldaien-farplane) | [Kaldaien/Farplane](https://github.com/Kaldaien/Farplane) | None |  | A memory editing suite for Final Fantasy X/X-2 HD Remaster |
+| [philiparmstead-ffx-trainer](mods/philiparmstead-ffx-trainer) | [PhilipArmstead/FFX-Trainer](https://github.com/PhilipArmstead/FFX-Trainer) | GPL-3.0 | v0.9.0 (1) | A collection of cheats for Final Fantasy X on Steam. |
 
 ## Modding tools, editors and guides
 
 | Folder | Official name | Licence | Release | Description |
 |---|---|---|---|---|
-| [bitpatty-ffx-checksum-repair-tool](tools/bitpatty-ffx-checksum-repair-tool) | [BitPatty/ffx-checksum-repair-tool](https://github.com/BitPatty/ffx-checksum-repair-tool) | AGPL-3.0 | 1.0.0 (1) | Repairs checksums of corrupted Final Fantasy X (HD-Remaster) save files |
-| [bplu4t2f-ffx-save-editor](tools/bplu4t2f-ffx-save-editor) | [bplu4t2f/ffx-save-editor](https://github.com/bplu4t2f/ffx-save-editor) | None |  | Final Fantasy X save editor (browser based) |
-| [cheyckhildebrand-spira-modifier](tools/cheyckhildebrand-spira-modifier) | [CheyckHildebrand/Spira-Modifier](https://github.com/CheyckHildebrand/Spira-Modifier) | GPL-3.0 | SpiraModifier (1) | Bilingual modding tool for Final Fantasy X HD Remaster. |
-| [das-misc-ffx-hd-save-editor](tools/das-misc-ffx-hd-save-editor) | [Das_Misc/FFX_HD_Save_Editor](https://gitlab.com/Das_Misc/FFX_HD_Save_Editor) | See project |  |  |
-| [evelyntsmg-fh-tools-atelier](tools/evelyntsmg-fh-tools-atelier) | [EvelynTSMG/fh-tools-atelier](https://github.com/EvelynTSMG/fh-tools-atelier) | MIT |  | Fahrenheit ATEL Compiler |
-| [evelyntsmg-fh-tools-step](tools/evelyntsmg-fh-tools-step) | [EvelynTSMG/fh-tools-step](https://github.com/EvelynTSMG/fh-tools-step) | MIT |  | A symbol table parser used to generate Fahrenheit call delegates. |
-| [fahrenheit-crew-fh-mods-template](tools/fahrenheit-crew-fh-mods-template) | [fahrenheit-crew/fh-mods-template](https://github.com/fahrenheit-crew/fh-mods-template) | MIT |  | A mod template for Fahrenheit, the mod framework for FF X/X-2 HD. |
-| [ffgriever-dds-phyre-tool](tools/ffgriever-dds-phyre-tool) | [ffgriever/dds-phyre-tool](https://gitlab.com/ffgriever/dds-phyre-tool) | See project |  |  |
-| [heartlessseph-ffx-ebp-model-replacer](tools/heartlessseph-ffx-ebp-model-replacer) | [HeartlessSeph/FFX_EBP_Model_Replacer](https://github.com/HeartlessSeph/FFX_EBP_Model_Replacer) | None | 1.0 (1) | A simple tool to swap out models in the script (ebp) files of FFX/FFX-2. |
-| [heartlessseph-ffx2-010-templates](tools/heartlessseph-ffx2-010-templates) | [HeartlessSeph/FFX2-010-Templates](https://github.com/HeartlessSeph/FFX2-010-Templates) | None |  | A collection of 010 Editor templates for Final Fantasy X-2 |
-| [jshethbright-ffxperfected](tools/jshethbright-ffxperfected) | [jshethbright/FFXPerfected](https://github.com/jshethbright/FFXPerfected) | None |  | Spoiler-free Windows Steam setup guide for a modded Final Fantasy X HD Remaster |
-| [kaldaien-vbfextract](tools/kaldaien-vbfextract) | [Kaldaien/VBFExtract](https://github.com/Kaldaien/VBFExtract) | None |  | A tool to extract files from Final Fantasy X/X-2 HD Remaster on Steam |
-| [karifean-ffxdataparser](tools/karifean-ffxdataparser) | [Karifean/FFXDataParser](https://github.com/Karifean/FFXDataParser) | MIT |  |  |
-| [michivi-vbf-fs](tools/michivi-vbf-fs) | [michivi/vbf-fs](https://github.com/michivi/vbf-fs) | BSD-3-Clause | v1.0.0-alpha (5) | Tools for VBF archive file manipulation. |
-| [nathan771-ffx-2-binary-editor](tools/nathan771-ffx-2-binary-editor) | [Nathan771/FFX-2_binary_editor](https://github.com/Nathan771/FFX-2_binary_editor) | None |  | Ferramenta para extração e injeção de textos nos arquivos binários de Final Fantasy X-2 (HD Remaster) . Desenvolvida para o projeto de tradução PT-BR |
-| [nfgodin-ffx-ai-tool](tools/nfgodin-ffx-ai-tool) | [NfgOdin/FFX_AI_Tool](https://github.com/NfgOdin/FFX_AI_Tool) | None | v1.2.0 (1) |  |
-| [nfgodin-ffx-audio-tool](tools/nfgodin-ffx-audio-tool) | [NfgOdin/FFX_Audio_Tool](https://github.com/NfgOdin/FFX_Audio_Tool) | None | v1.0.0 (1) |  |
-| [nfgodin-ffx-phyre-tool](tools/nfgodin-ffx-phyre-tool) | [NfgOdin/FFX-Phyre-Tool](https://github.com/NfgOdin/FFX-Phyre-Tool) | None | v3.0.0 (1) | A clean, modern, utility to seamlessly extract and repack 3D models and textures for Final Fantasy X/X-2 HD Remaster using the modern glTF 2.0 standard. |
-| [nfgodin-ffx-shop-tool](tools/nfgodin-ffx-shop-tool) | [NfgOdin/FFX_Shop_Tool](https://github.com/NfgOdin/FFX_Shop_Tool) | MIT | v1.0.0 (1) |  |
-| [nfgodin-ffx-sphere-grid-tool](tools/nfgodin-ffx-sphere-grid-tool) | [NfgOdin/FFX_Sphere_Grid_Tool](https://github.com/NfgOdin/FFX_Sphere_Grid_Tool) | None | v1.0.0 (1) |  |
-| [nfgodin-spira-text-tool](tools/nfgodin-spira-text-tool) | [NfgOdin/Spira_Text_Tool](https://github.com/NfgOdin/Spira_Text_Tool) | None | v1.2.0 (1) |  |
-| [osdanova-ffxprojecteditor](tools/osdanova-ffxprojecteditor) | [osdanova/FFXProjectEditor](https://github.com/osdanova/FFXProjectEditor) | None | Release_1.2 (2) |  |
-| [pika15959-blitzball-editor-workinprogress](tools/pika15959-blitzball-editor-workinprogress) | [Pika15959/Blitzball_Editor_workInProgress](https://github.com/Pika15959/Blitzball_Editor_workInProgress) | None |  | Let's you modify the player growth curves, and player levels in save files; effectively stat editting. |
-| [roblesi-ffx-steamos-setup](tools/roblesi-ffx-steamos-setup) | [roblesi/ffx-steamos-setup](https://github.com/roblesi/ffx-steamos-setup) | MIT |  | Claude Code playbook to reproduce a modded FFX HD Remaster (textures, cutscenes, 120 FPS frame gen, fast loads) on SteamOS-style Linux |
-| [the1corrupted-ffx-save-editor-all-platform](tools/the1corrupted-ffx-save-editor-all-platform) | [the1corrupted/ffx-save-editor-all-platform](https://github.com/the1corrupted/ffx-save-editor-all-platform) | Apache-2.0 | v0.2.0 (3) | A rust-based rewrite of a Final Fantasy X save editor with emphasis on the HD Remaster and steam version |
-| [trowgundam-untitled-project-x-config](tools/trowgundam-untitled-project-x-config) | [trowgundam/Untitled-Project-X-Config](https://github.com/trowgundam/Untitled-Project-X-Config) | None | 0.1.2 (1) | Configuration Utility for Kaldaien's Untitled Project X. |
-| [wanxtitanx-ffx-editor-releases](tools/wanxtitanx-ffx-editor-releases) | [WanxTitanx/ffx-editor-releases](https://github.com/WanxTitanx/ffx-editor-releases) | GPL-3.0 | prerequisites (2) | Official binary downloads for Spira Reforge Studio / FFX Editor. |
-| [wanxtitanx-ffx-magic-re](tools/wanxtitanx-ffx-magic-re) | [WanxTitanx/ffx-magic-re](https://github.com/WanxTitanx/ffx-magic-re) | MIT |  |  |
-| [xenusvale-ffx-decompression-project](tools/xenusvale-ffx-decompression-project) | [XenusVale/ffx-decompression-project](https://github.com/XenusVale/ffx-decompression-project) | None |  | A tool for compressing and decompressing files related to Final Fantasy X. |
-| [yutamago-ffx-atel-sharp](tools/yutamago-ffx-atel-sharp) | [yutamago/ffx-atel-sharp](https://github.com/yutamago/ffx-atel-sharp) | MIT | v0.1.0-alpha.1 (4) | Atel#: FFX's event and battle scripts in C# |
-| [yutamago-ffx-mod-skills](tools/yutamago-ffx-mod-skills) | [yutamago/ffx-mod-skills](https://github.com/yutamago/ffx-mod-skills) | MIT |  | Skills for AI coding agents making Final Fantasy X/X-2 HD mods with the Fahrenheit framework (unofficial) |
-| [yutamago-ffx-music-studio](tools/yutamago-ffx-music-studio) | [yutamago/ffx-music-studio](https://github.com/yutamago/ffx-music-studio) | See project |  | Player and editor for the PS2 music of your own Final Fantasy X disc, with MIDI/SoundFont export for DAWs |
+| [bitpatty-ffx-checksum-repair-tool](mods/bitpatty-ffx-checksum-repair-tool) | [BitPatty/ffx-checksum-repair-tool](https://github.com/BitPatty/ffx-checksum-repair-tool) | AGPL-3.0 | 1.0.0 (1) | Repairs checksums of corrupted Final Fantasy X (HD-Remaster) save files |
+| [bplu4t2f-ffx-save-editor](mods/bplu4t2f-ffx-save-editor) | [bplu4t2f/ffx-save-editor](https://github.com/bplu4t2f/ffx-save-editor) | None |  | Final Fantasy X save editor (browser based) |
+| [cheyckhildebrand-spira-modifier](mods/cheyckhildebrand-spira-modifier) | [CheyckHildebrand/Spira-Modifier](https://github.com/CheyckHildebrand/Spira-Modifier) | GPL-3.0 | SpiraModifier (1) | Bilingual modding tool for Final Fantasy X HD Remaster. |
+| [das-misc-ffx-hd-save-editor](mods/das-misc-ffx-hd-save-editor) | [Das_Misc/FFX_HD_Save_Editor](https://gitlab.com/Das_Misc/FFX_HD_Save_Editor) | See project |  |  |
+| [evelyntsmg-fh-tools-atelier](mods/evelyntsmg-fh-tools-atelier) | [EvelynTSMG/fh-tools-atelier](https://github.com/EvelynTSMG/fh-tools-atelier) | MIT |  | Fahrenheit ATEL Compiler |
+| [evelyntsmg-fh-tools-step](mods/evelyntsmg-fh-tools-step) | [EvelynTSMG/fh-tools-step](https://github.com/EvelynTSMG/fh-tools-step) | MIT |  | A symbol table parser used to generate Fahrenheit call delegates. |
+| [fahrenheit-crew-fh-mods-template](mods/fahrenheit-crew-fh-mods-template) | [fahrenheit-crew/fh-mods-template](https://github.com/fahrenheit-crew/fh-mods-template) | MIT |  | A mod template for Fahrenheit, the mod framework for FF X/X-2 HD. |
+| [ffgriever-dds-phyre-tool](mods/ffgriever-dds-phyre-tool) | [ffgriever/dds-phyre-tool](https://gitlab.com/ffgriever/dds-phyre-tool) | See project |  |  |
+| [heartlessseph-ffx-ebp-model-replacer](mods/heartlessseph-ffx-ebp-model-replacer) | [HeartlessSeph/FFX_EBP_Model_Replacer](https://github.com/HeartlessSeph/FFX_EBP_Model_Replacer) | None | 1.0 (1) | A simple tool to swap out models in the script (ebp) files of FFX/FFX-2. |
+| [heartlessseph-ffx2-010-templates](mods/heartlessseph-ffx2-010-templates) | [HeartlessSeph/FFX2-010-Templates](https://github.com/HeartlessSeph/FFX2-010-Templates) | None |  | A collection of 010 Editor templates for Final Fantasy X-2 |
+| [jshethbright-ffxperfected](mods/jshethbright-ffxperfected) | [jshethbright/FFXPerfected](https://github.com/jshethbright/FFXPerfected) | None |  | Spoiler-free Windows Steam setup guide for a modded Final Fantasy X HD Remaster |
+| [kaldaien-vbfextract](mods/kaldaien-vbfextract) | [Kaldaien/VBFExtract](https://github.com/Kaldaien/VBFExtract) | None |  | A tool to extract files from Final Fantasy X/X-2 HD Remaster on Steam |
+| [karifean-ffxdataparser](mods/karifean-ffxdataparser) | [Karifean/FFXDataParser](https://github.com/Karifean/FFXDataParser) | MIT |  |  |
+| [michivi-vbf-fs](mods/michivi-vbf-fs) | [michivi/vbf-fs](https://github.com/michivi/vbf-fs) | BSD-3-Clause | v1.0.0-alpha (5) | Tools for VBF archive file manipulation. |
+| [nathan771-ffx-2-binary-editor](mods/nathan771-ffx-2-binary-editor) | [Nathan771/FFX-2_binary_editor](https://github.com/Nathan771/FFX-2_binary_editor) | None |  | Ferramenta para extração e injeção de textos nos arquivos binários de Final Fantasy X-2 (HD Remaster) . Desenvolvida para o projeto de tradução PT-BR |
+| [nfgodin-ffx-ai-tool](mods/nfgodin-ffx-ai-tool) | [NfgOdin/FFX_AI_Tool](https://github.com/NfgOdin/FFX_AI_Tool) | None | v1.2.0 (1) |  |
+| [nfgodin-ffx-audio-tool](mods/nfgodin-ffx-audio-tool) | [NfgOdin/FFX_Audio_Tool](https://github.com/NfgOdin/FFX_Audio_Tool) | None | v1.0.0 (1) |  |
+| [nfgodin-ffx-phyre-tool](mods/nfgodin-ffx-phyre-tool) | [NfgOdin/FFX-Phyre-Tool](https://github.com/NfgOdin/FFX-Phyre-Tool) | None | v3.0.0 (1) | A clean, modern, utility to seamlessly extract and repack 3D models and textures for Final Fantasy X/X-2 HD Remaster using the modern glTF 2.0 standard. |
+| [nfgodin-ffx-shop-tool](mods/nfgodin-ffx-shop-tool) | [NfgOdin/FFX_Shop_Tool](https://github.com/NfgOdin/FFX_Shop_Tool) | MIT | v1.0.0 (1) |  |
+| [nfgodin-ffx-sphere-grid-tool](mods/nfgodin-ffx-sphere-grid-tool) | [NfgOdin/FFX_Sphere_Grid_Tool](https://github.com/NfgOdin/FFX_Sphere_Grid_Tool) | None | v1.0.0 (1) |  |
+| [nfgodin-spira-text-tool](mods/nfgodin-spira-text-tool) | [NfgOdin/Spira_Text_Tool](https://github.com/NfgOdin/Spira_Text_Tool) | None | v1.2.0 (1) |  |
+| [osdanova-ffxprojecteditor](mods/osdanova-ffxprojecteditor) | [osdanova/FFXProjectEditor](https://github.com/osdanova/FFXProjectEditor) | None | Release_1.2 (2) |  |
+| [pika15959-blitzball-editor-workinprogress](mods/pika15959-blitzball-editor-workinprogress) | [Pika15959/Blitzball_Editor_workInProgress](https://github.com/Pika15959/Blitzball_Editor_workInProgress) | None |  | Let's you modify the player growth curves, and player levels in save files; effectively stat editting. |
+| [roblesi-ffx-steamos-setup](mods/roblesi-ffx-steamos-setup) | [roblesi/ffx-steamos-setup](https://github.com/roblesi/ffx-steamos-setup) | MIT |  | Claude Code playbook to reproduce a modded FFX HD Remaster (textures, cutscenes, 120 FPS frame gen, fast loads) on SteamOS-style Linux |
+| [the1corrupted-ffx-save-editor-all-platform](mods/the1corrupted-ffx-save-editor-all-platform) | [the1corrupted/ffx-save-editor-all-platform](https://github.com/the1corrupted/ffx-save-editor-all-platform) | Apache-2.0 | v0.2.0 (3) | A rust-based rewrite of a Final Fantasy X save editor with emphasis on the HD Remaster and steam version |
+| [trowgundam-untitled-project-x-config](mods/trowgundam-untitled-project-x-config) | [trowgundam/Untitled-Project-X-Config](https://github.com/trowgundam/Untitled-Project-X-Config) | None | 0.1.2 (1) | Configuration Utility for Kaldaien's Untitled Project X. |
+| [wanxtitanx-ffx-editor-releases](mods/wanxtitanx-ffx-editor-releases) | [WanxTitanx/ffx-editor-releases](https://github.com/WanxTitanx/ffx-editor-releases) | GPL-3.0 | prerequisites (2) | Official binary downloads for Spira Reforge Studio / FFX Editor. |
+| [wanxtitanx-ffx-magic-re](mods/wanxtitanx-ffx-magic-re) | [WanxTitanx/ffx-magic-re](https://github.com/WanxTitanx/ffx-magic-re) | MIT |  |  |
+| [xenusvale-ffx-decompression-project](mods/xenusvale-ffx-decompression-project) | [XenusVale/ffx-decompression-project](https://github.com/XenusVale/ffx-decompression-project) | None |  | A tool for compressing and decompressing files related to Final Fantasy X. |
+| [yutamago-ffx-atel-sharp](mods/yutamago-ffx-atel-sharp) | [yutamago/ffx-atel-sharp](https://github.com/yutamago/ffx-atel-sharp) | MIT | v0.1.0-alpha.1 (4) | Atel#: FFX's event and battle scripts in C# |
+| [yutamago-ffx-mod-skills](mods/yutamago-ffx-mod-skills) | [yutamago/ffx-mod-skills](https://github.com/yutamago/ffx-mod-skills) | MIT |  | Skills for AI coding agents making Final Fantasy X/X-2 HD mods with the Fahrenheit framework (unofficial) |
+| [yutamago-ffx-music-studio](mods/yutamago-ffx-music-studio) | [yutamago/ffx-music-studio](https://github.com/yutamago/ffx-music-studio) | See project |  | Player and editor for the PS2 music of your own Final Fantasy X disc, with MIDI/SoundFont export for DAWs |
 
 ## Fan remakes and engine ports
 
