@@ -1,4 +1,7 @@
-"""Download the release files listed in catalogue/releases.json into releases/ (git-ignored).
+"""Download release files listed in catalogue/releases.json into releases/ (git-ignored).
+
+    python scripts/fetch_releases.py NAME ...    the files of these projects
+    python scripts/fetch_releases.py --all       every file, about 3.4 GB
 
 Files already there at the right size are skipped, so it can be run again after an interruption.
 Nothing that is downloaded is ever run or unpacked.
@@ -31,6 +34,14 @@ def fetch(a):
 
 
 assets = json.loads((ROOT / "catalogue" / "releases.json").read_text(encoding="utf-8"))
+names = sys.argv[1:]
+if not names:
+    sys.exit(__doc__)
+if names != ["--all"]:
+    unknown = set(names) - {a["project"] for a in assets}
+    if unknown:
+        sys.exit("No release files listed for: " + ", ".join(sorted(unknown)))
+    assets = [a for a in assets if a["project"] in names]
 with ThreadPoolExecutor(8) as ex:
     failed = [e for e in ex.map(fetch, assets) if e]
 print(f"{len(assets) - len(failed)} of {len(assets)} release files present")

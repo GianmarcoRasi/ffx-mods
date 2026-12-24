@@ -5,8 +5,8 @@
     python scripts/update.py --apply NAME ...   only these (our name or the official one)
 
 --apply also clones a registered project that is missing, refreshes catalogue/releases.json and rewrites
-README.md. It never commits, and it skips a project that has local changes. Run scripts/fetch_releases.py
-afterwards for new release files. Reading releases needs the GitHub command line tool (gh), signed in.
+README.md. It never commits, and it skips a project that has local changes. scripts/fetch_releases.py
+downloads release files. Reading releases needs the GitHub command line tool (gh), signed in.
 """
 import argparse, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor

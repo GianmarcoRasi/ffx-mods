@@ -3,7 +3,7 @@
 A collection of mods and modding tools for the Final Fantasy X/X-2 HD Remaster, started on 2026-12-24.
 
 - **87 projects** from GitHub and GitLab in `mods/`, each a git submodule pinned to the version collected. They belong to their authors, under their own licences.
-- **134 release files**, the newest release of each project that has one. They're in `releases/`, which git ignores.
+- **A list of 134 release files**, the newest release of each project that has one. They aren't kept here: `scripts/fetch_releases.py` downloads a project's into `releases/`, which git ignores.
 - **[282 Nexus Mods entries](catalogue/nexus.md)**, as a catalogue with links. The files themselves need a Nexus account.
 - **8 fan remakes and engine ports**, listed at the end. Each is a repository of its own in `ffx-remakes`, next to this one.
 
@@ -14,7 +14,7 @@ Every folder is named `author-name`, in lowercase with hyphens. [registry.json](
 ```
 python scripts/update.py                  # what has a newer version
 python scripts/update.py --apply          # fetch the new versions
-python scripts/fetch_releases.py          # download new release files
+python scripts/fetch_releases.py NAME     # download a project's release files, or --all
 ```
 
 `--apply` changes the folders but doesn't commit, so `git status` then shows which projects moved. To add a project, add it to `registry.json`, run `update.py --apply` with its name, then `git submodule add <url> mods/<name>` if it's a mod.
@@ -30,7 +30,6 @@ python scripts/fetch_releases.py          # download new release files
 ```
 git -c core.longpaths=true submodule update --init --depth 1 --jobs 8
 python scripts/update.py --apply
-python scripts/fetch_releases.py
 ```
 
 The second command also clones the remakes, and moves every project to its newest version.
