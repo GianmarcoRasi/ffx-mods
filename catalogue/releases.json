@@ -1,14 +1,6 @@
 [
  {
-  "repo": "fahrenheit-crew/fahrenheit",
-  "tag": "v1.1.0",
-  "published": "2026-12-22T23:00:21Z",
-  "name": "fahrenheit_release_windows_v1.1.0.zip",
-  "size": 50520770,
-  "url": "https://github.com/fahrenheit-crew/fahrenheit/releases/download/v1.1.0/fahrenheit_release_windows_v1.1.0.zip"
- },
- {
-  "repo": "fahrenheit-crew/fahrenheit",
+  "project": "fahrenheit-crew-fahrenheit",
   "tag": "v1.1.0",
   "published": "2026-12-22T23:00:21Z",
   "name": "fahrenheit_release_linux_v1.1.0.zip",
@@ -16,143 +8,15 @@
   "url": "https://github.com/fahrenheit-crew/fahrenheit/releases/download/v1.1.0/fahrenheit_release_linux_v1.1.0.zip"
  },
  {
-  "repo": "WanxTitanx/ffx-external-file-loader",
-  "tag": "v1.1.3-steam-20261001.1",
-  "published": "2026-10-02T18:25:48Z",
-  "name": "ff10-file-loader-steam-20261001.zip",
-  "size": 31939,
-  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/ff10-file-loader-steam-20261001.zip"
+  "project": "fahrenheit-crew-fahrenheit",
+  "tag": "v1.1.0",
+  "published": "2026-12-22T23:00:21Z",
+  "name": "fahrenheit_release_windows_v1.1.0.zip",
+  "size": 50520770,
+  "url": "https://github.com/fahrenheit-crew/fahrenheit/releases/download/v1.1.0/fahrenheit_release_windows_v1.1.0.zip"
  },
  {
-  "repo": "WanxTitanx/ffx-external-file-loader",
-  "tag": "v1.1.3-steam-20261001.1",
-  "published": "2026-10-02T18:25:48Z",
-  "name": "SHA256SUMS.txt",
-  "size": 189,
-  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/SHA256SUMS.txt"
- },
- {
-  "repo": "WanxTitanx/ffx-external-file-loader",
-  "tag": "v1.1.3-steam-20261001.1",
-  "published": "2026-10-02T18:25:48Z",
-  "name": "ff10-file-loader.dll",
-  "size": 53248,
-  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/ff10-file-loader.dll"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-setup-guide.md",
-  "size": 5154,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-setup-guide.md"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-linux-x64.zip",
-  "size": 194280146,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.zip"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-linux-x64.build-evidence.json",
-  "size": 149411,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.build-evidence.json"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-linux-x64.inventory.json",
-  "size": 9038,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.inventory.json"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-release-notes.md",
-  "size": 1367,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-release-notes.md"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncherSetup-1.0.20-win-x64.msi",
-  "size": 177512448,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherSetup-1.0.20-win-x64.msi"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-win-x64.build-evidence.json",
-  "size": 6685,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-win-x64.build-evidence.json"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncher-1.0.20-win-x64.zip",
-  "size": 199496175,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-win-x64.zip"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncherUpdate-1.0.20-win-x64.build-evidence.json",
-  "size": 4141,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherUpdate-1.0.20-win-x64.build-evidence.json"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "register-launcher-portable.py",
-  "size": 14375,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/register-launcher-portable.py"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "FFXModLauncherUpdate-1.0.20-win-x64.zip",
-  "size": 199452422,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherUpdate-1.0.20-win-x64.zip"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-launcher-releases",
-  "tag": "v1.0.20",
-  "published": "2026-10-28T18:40:30Z",
-  "name": "SHA256SUMS",
-  "size": 1186,
-  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/SHA256SUMS"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-hooks",
-  "tag": "v0.9.0-beta.2",
-  "published": "2026-11-28T05:27:59Z",
-  "name": "ffx-hooks-release-v0.9.0-beta.2.zip",
-  "size": 359809866,
-  "url": "https://github.com/WanxTitanx/ffx-mod-hooks/releases/download/v0.9.0-beta.2/ffx-hooks-release-v0.9.0-beta.2.zip"
- },
- {
-  "repo": "WanxTitanx/ffx-mod-hooks",
-  "tag": "v0.9.0-beta.2",
-  "published": "2026-11-28T05:27:59Z",
-  "name": "SHA256SUMS",
-  "size": 102,
-  "url": "https://github.com/WanxTitanx/ffx-mod-hooks/releases/download/v0.9.0-beta.2/SHA256SUMS"
- },
- {
-  "repo": "NfgOdin/Spira_Mod_Manager",
+  "project": "nfgodin-spira-mod-manager",
   "tag": "v3.3.2",
   "published": "2026-09-30T02:47:03Z",
   "name": "SpiraMM.rar",
@@ -160,471 +24,143 @@
   "url": "https://github.com/NfgOdin/Spira_Mod_Manager/releases/download/v3.3.2/SpiraMM.rar"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX.7z",
-  "size": 14710638,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX.7z"
+  "project": "wanxtitanx-ffx-external-file-loader",
+  "tag": "v1.1.3-steam-20261001.1",
+  "published": "2026-10-02T18:25:48Z",
+  "name": "ff10-file-loader-steam-20261001.zip",
+  "size": 31939,
+  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/ff10-file-loader-steam-20261001.zip"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_1.7z",
-  "size": 14746952,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_1.7z"
+  "project": "wanxtitanx-ffx-external-file-loader",
+  "tag": "v1.1.3-steam-20261001.1",
+  "published": "2026-10-02T18:25:48Z",
+  "name": "ff10-file-loader.dll",
+  "size": 53248,
+  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/ff10-file-loader.dll"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_2.7z",
-  "size": 15164862,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_2.7z"
+  "project": "wanxtitanx-ffx-external-file-loader",
+  "tag": "v1.1.3-steam-20261001.1",
+  "published": "2026-10-02T18:25:48Z",
+  "name": "SHA256SUMS.txt",
+  "size": 189,
+  "url": "https://github.com/WanxTitanx/ffx-external-file-loader/releases/download/v1.1.3-steam-20261001.1/SHA256SUMS.txt"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_3.7z",
-  "size": 14343032,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_3.7z"
+  "project": "wanxtitanx-ffx-mod-hooks",
+  "tag": "v0.9.0-beta.2",
+  "published": "2026-11-28T05:27:59Z",
+  "name": "ffx-hooks-release-v0.9.0-beta.2.zip",
+  "size": 359809866,
+  "url": "https://github.com/WanxTitanx/ffx-mod-hooks/releases/download/v0.9.0-beta.2/ffx-hooks-release-v0.9.0-beta.2.zip"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_4.7z",
-  "size": 13921072,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_4.7z"
+  "project": "wanxtitanx-ffx-mod-hooks",
+  "tag": "v0.9.0-beta.2",
+  "published": "2026-11-28T05:27:59Z",
+  "name": "SHA256SUMS",
+  "size": 102,
+  "url": "https://github.com/WanxTitanx/ffx-mod-hooks/releases/download/v0.9.0-beta.2/SHA256SUMS"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_5.7z",
-  "size": 13939156,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_5.7z"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-linux-x64.build-evidence.json",
+  "size": 149411,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.build-evidence.json"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_7.7z",
-  "size": 13861032,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_7.7z"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-linux-x64.inventory.json",
+  "size": 9038,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.inventory.json"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_8.7z",
-  "size": 13898297,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_8.7z"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-linux-x64.zip",
+  "size": 194280146,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-linux-x64.zip"
  },
  {
-  "repo": "Kaldaien/UnX",
-  "tag": "unx_091",
-  "published": "2017-10-30T08:50:06Z",
-  "name": "UnX_0_9_1_9.7z",
-  "size": 13967265,
-  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_9.7z"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-release-notes.md",
+  "size": 1367,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-release-notes.md"
  },
  {
-  "repo": "fahrenheit-crew/fh-mods-efp",
-  "tag": "v1.0.0",
-  "published": "2026-12-18T00:52:36Z",
-  "name": "fhefp_release_v1.0.0.zip",
-  "size": 25366,
-  "url": "https://github.com/fahrenheit-crew/fh-mods-efp/releases/download/v1.0.0/fhefp_release_v1.0.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-setup-guide.md",
+  "size": 5154,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-setup-guide.md"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.fps-unlock-0.1.0.zip",
-  "size": 153999,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.fps-unlock-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-win-x64.build-evidence.json",
+  "size": 6685,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-win-x64.build-evidence.json"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.debug-revival-0.1.0.zip",
-  "size": 216911,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.debug-revival-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncher-1.0.20-win-x64.zip",
+  "size": 199496175,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncher-1.0.20-win-x64.zip"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.modern-minimap-0.1.0.zip",
-  "size": 86758,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.modern-minimap-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncherSetup-1.0.20-win-x64.msi",
+  "size": 177512448,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherSetup-1.0.20-win-x64.msi"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.no-hd-post-effects-0.1.0.zip",
-  "size": 66526,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.no-hd-post-effects-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncherUpdate-1.0.20-win-x64.build-evidence.json",
+  "size": 4141,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherUpdate-1.0.20-win-x64.build-evidence.json"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.bug-fixes-0.1.0.zip",
-  "size": 66715,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.bug-fixes-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "FFXModLauncherUpdate-1.0.20-win-x64.zip",
+  "size": 199452422,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/FFXModLauncherUpdate-1.0.20-win-x64.zip"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-aspect-ratio-0.1.0.zip",
-  "size": 68539,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-aspect-ratio-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "register-launcher-portable.py",
+  "size": 14375,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/register-launcher-portable.py"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-bundle-0.1.0.zip",
-  "size": 2786663,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-bundle-0.1.0.zip"
+  "project": "wanxtitanx-ffx-mod-launcher-releases",
+  "tag": "v1.0.20",
+  "published": "2026-10-28T18:40:30Z",
+  "name": "SHA256SUMS",
+  "size": 1186,
+  "url": "https://github.com/WanxTitanx/ffx-mod-launcher-releases/releases/download/v1.0.20/SHA256SUMS"
  },
  {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-characters-0.1.0.zip",
-  "size": 2117300,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-characters-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-effects-0.1.0.zip",
-  "size": 2111847,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-effects-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-game-feel-0.1.0.zip",
-  "size": 66484,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-game-feel-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-interface-0.1.0.zip",
-  "size": 2184189,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-interface-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-maps-0.1.0.zip",
-  "size": 2112074,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-maps-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-lighting-0.1.0.zip",
-  "size": 2116380,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-lighting-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-movies-0.1.0.zip",
-  "size": 2112676,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-movies-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-music-engine-0.1.0.zip",
-  "size": 2372648,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-music-engine-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-mods",
-  "tag": "v0.1.0",
-  "published": "2026-11-10T01:07:33Z",
-  "name": "yuta.ps2-soundtrack-0.1.0.zip",
-  "size": 2113751,
-  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-soundtrack-0.1.0.zip"
- },
- {
-  "repo": "clankercode/ffx-bossbars",
-  "tag": "v0.2.0",
-  "published": "2026-12-14T07:46:55Z",
-  "name": "xertrov.bossbars-0.2.0.zip",
-  "size": 411641,
-  "url": "https://github.com/clankercode/ffx-bossbars/releases/download/v0.2.0/xertrov.bossbars-0.2.0.zip"
- },
- {
-  "repo": "clankercode/ffx-cloisterskip",
-  "tag": "v0.1.0",
-  "published": "2026-12-14T12:18:12Z",
-  "name": "xertrov.cloisterskip-0.1.0.zip",
-  "size": 63543,
-  "url": "https://github.com/clankercode/ffx-cloisterskip/releases/download/v0.1.0/xertrov.cloisterskip-0.1.0.zip"
- },
- {
-  "repo": "clankercode/ffx-softreset",
-  "tag": "v0.2.1",
-  "published": "2026-12-15T09:02:49Z",
-  "name": "xertrov.softreset-0.2.1.zip",
-  "size": 45560,
-  "url": "https://github.com/clankercode/ffx-softreset/releases/download/v0.2.1/xertrov.softreset-0.2.1.zip"
- },
- {
-  "repo": "clankercode/ffx-draw3d",
-  "tag": "v0.1.0",
-  "published": "2026-12-04T02:04:47Z",
-  "name": "xertrov.draw3d-0.1.0.zip",
-  "size": 576567,
-  "url": "https://github.com/clankercode/ffx-draw3d/releases/download/v0.1.0/xertrov.draw3d-0.1.0.zip"
- },
- {
-  "repo": "clankercode/ffx-draw3d",
-  "tag": "v0.1.0",
-  "published": "2026-12-04T02:04:47Z",
-  "name": "xertrov.draw3d-sample-0.1.0.zip",
-  "size": 23720,
-  "url": "https://github.com/clankercode/ffx-draw3d/releases/download/v0.1.0/xertrov.draw3d-sample-0.1.0.zip"
- },
- {
-  "repo": "clankercode/ffx-widerscreen",
-  "tag": "v0.9.0",
-  "published": "2026-12-02T13:23:17Z",
-  "name": "xertrov.widerscreen-0.9.0.zip",
-  "size": 188804,
-  "url": "https://github.com/clankercode/ffx-widerscreen/releases/download/v0.9.0/xertrov.widerscreen-0.9.0.zip"
- },
- {
-  "repo": "clankercode/ffx-widerscreen",
-  "tag": "v0.9.0",
-  "published": "2026-12-02T13:23:17Z",
-  "name": "xertrov.widerscreen-sample-0.9.0.zip",
-  "size": 21976,
-  "url": "https://github.com/clankercode/ffx-widerscreen/releases/download/v0.9.0/xertrov.widerscreen-sample-0.9.0.zip"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-full-v0.5.4.zip.sha256",
-  "size": 90,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-full-v0.5.4.zip",
-  "size": 38090311,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-full-v0.5.4.zip.provenance.json",
-  "size": 22320,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-mod-v0.5.4.zip.sha256",
-  "size": 89,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-mod-v0.5.4.zip",
-  "size": 9139223,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip"
- },
- {
-  "repo": "Exoridus/ffx-parry-mod",
-  "tag": "v0.5.4",
-  "published": "2026-10-25T05:15:48Z",
-  "name": "fhparry-mod-v0.5.4.zip.provenance.json",
-  "size": 13913,
-  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-full-v0.2.0.zip.sha256",
-  "size": 88,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-mod-v0.2.0.zip.provenance.json",
-  "size": 5618,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-mod-v0.2.0.zip.sha256",
-  "size": 87,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-full-v0.2.0.zip.provenance.json",
-  "size": 12235,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-mod-v0.2.0.zip",
-  "size": 52015,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip"
- },
- {
-  "repo": "Exoridus/ffx-qol-mod",
-  "tag": "v0.2.0",
-  "published": "2026-10-25T05:03:53Z",
-  "name": "fhqol-full-v0.2.0.zip",
-  "size": 29002652,
-  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-mod-v0.1.0.zip.provenance.json",
-  "size": 22140,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-full-v0.1.0.zip",
-  "size": 39798943,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-mod-v0.1.0.zip",
-  "size": 10848178,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-mod-v0.1.0.zip.sha256",
-  "size": 87,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-full-v0.1.0.zip.sha256",
-  "size": 88,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip.sha256"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "fhvrr-full-v0.1.0.zip.provenance.json",
-  "size": 28897,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip.provenance.json"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "ffmpeg-8.0.1-source.tar.xz",
-  "size": 11388848,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/ffmpeg-8.0.1-source.tar.xz"
- },
- {
-  "repo": "Exoridus/ffx-vrr-mod",
-  "tag": "v0.1.0",
-  "published": "2026-10-25T07:20:09Z",
-  "name": "ffmpeg-8.0.1-source.tar.xz.sha256",
-  "size": 93,
-  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/ffmpeg-8.0.1-source.tar.xz.sha256"
- },
- {
-  "repo": "XenusVale/seymour-reborn",
-  "tag": "v1.0.2",
-  "published": "2024-09-16T22:25:07Z",
-  "name": "Seymour.Reborn.zip",
-  "size": 164233523,
-  "url": "https://github.com/XenusVale/seymour-reborn/releases/download/v1.0.2/Seymour.Reborn.zip"
- },
- {
-  "repo": "XenusVale/sin-reborn",
-  "tag": "v1.0.1",
-  "published": "2024-09-16T21:59:38Z",
-  "name": "Sin.Reborn.exe",
-  "size": 923648,
-  "url": "https://github.com/XenusVale/sin-reborn/releases/download/v1.0.1/Sin.Reborn.exe"
- },
- {
-  "repo": "XenusVale/sin-unleashed",
-  "tag": "v1.0.1",
-  "published": "2024-09-16T22:41:56Z",
-  "name": "SinUnleashed.exe",
-  "size": 406016,
-  "url": "https://github.com/XenusVale/sin-unleashed/releases/download/v1.0.1/SinUnleashed.exe"
- },
- {
-  "repo": "HannibalSnekter/FFXSpeedrunMod",
-  "tag": "v1.8.1",
-  "published": "2026-11-26T10:24:59Z",
-  "name": "FFXSpeedrunMod.exe",
-  "size": 13499932,
-  "url": "https://github.com/HannibalSnekter/FFXSpeedrunMod/releases/download/v1.8.1/FFXSpeedrunMod.exe"
- },
- {
-  "repo": "TheShro/FFX-True-Break-Damage-Limit",
-  "tag": "v1.0",
-  "published": "2026-11-23T11:04:15Z",
-  "name": "True-Break-Damage-Limit-v1.0.zip",
-  "size": 87774,
-  "url": "https://github.com/TheShro/FFX-True-Break-Damage-Limit/releases/download/v1.0/True-Break-Damage-Limit-v1.0.zip"
- },
- {
-  "repo": "bladestorm360/FFX-X2-Screen-Reader",
+  "project": "bladestorm360-ffx-x2-screen-reader",
   "tag": "v1.0.4",
   "published": "2026-12-16T23:05:04Z",
   "name": "ffx-x2-screen-reader-1.0.4-payload.zip",
@@ -632,31 +168,311 @@
   "url": "https://github.com/bladestorm360/FFX-X2-Screen-Reader/releases/download/v1.0.4/ffx-x2-screen-reader-1.0.4-payload.zip"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
-  "tag": "v0.2.0-alpha.2",
-  "published": "2026-12-22T21:40:43Z",
-  "name": "ffxvr.zip",
-  "size": 4572465,
-  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr.zip"
+  "project": "clankercode-ffx-bossbars",
+  "tag": "v0.2.0",
+  "published": "2026-12-14T07:46:55Z",
+  "name": "xertrov.bossbars-0.2.0.zip",
+  "size": 411641,
+  "url": "https://github.com/clankercode/ffx-bossbars/releases/download/v0.2.0/xertrov.bossbars-0.2.0.zip"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
-  "tag": "v0.2.0-alpha.2",
-  "published": "2026-12-22T21:40:43Z",
-  "name": "ffxvr-target-art-0.2.0-alpha.2.zip",
-  "size": 6262782,
-  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr-target-art-0.2.0-alpha.2.zip"
+  "project": "clankercode-ffx-cloisterskip",
+  "tag": "v0.1.0",
+  "published": "2026-12-14T12:18:12Z",
+  "name": "xertrov.cloisterskip-0.1.0.zip",
+  "size": 63543,
+  "url": "https://github.com/clankercode/ffx-cloisterskip/releases/download/v0.1.0/xertrov.cloisterskip-0.1.0.zip"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
-  "tag": "v0.2.0-alpha.2",
-  "published": "2026-12-22T21:40:43Z",
-  "name": "ffxvr.zip.sha256",
-  "size": 77,
-  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr.zip.sha256"
+  "project": "clankercode-ffx-draw3d",
+  "tag": "v0.1.0",
+  "published": "2026-12-04T02:04:47Z",
+  "name": "xertrov.draw3d-0.1.0.zip",
+  "size": 576567,
+  "url": "https://github.com/clankercode/ffx-draw3d/releases/download/v0.1.0/xertrov.draw3d-0.1.0.zip"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
+  "project": "clankercode-ffx-draw3d",
+  "tag": "v0.1.0",
+  "published": "2026-12-04T02:04:47Z",
+  "name": "xertrov.draw3d-sample-0.1.0.zip",
+  "size": 23720,
+  "url": "https://github.com/clankercode/ffx-draw3d/releases/download/v0.1.0/xertrov.draw3d-sample-0.1.0.zip"
+ },
+ {
+  "project": "clankercode-ffx-softreset",
+  "tag": "v0.2.1",
+  "published": "2026-12-15T09:02:49Z",
+  "name": "xertrov.softreset-0.2.1.zip",
+  "size": 45560,
+  "url": "https://github.com/clankercode/ffx-softreset/releases/download/v0.2.1/xertrov.softreset-0.2.1.zip"
+ },
+ {
+  "project": "clankercode-ffx-widerscreen",
+  "tag": "v0.9.0",
+  "published": "2026-12-02T13:23:17Z",
+  "name": "xertrov.widerscreen-0.9.0.zip",
+  "size": 188804,
+  "url": "https://github.com/clankercode/ffx-widerscreen/releases/download/v0.9.0/xertrov.widerscreen-0.9.0.zip"
+ },
+ {
+  "project": "clankercode-ffx-widerscreen",
+  "tag": "v0.9.0",
+  "published": "2026-12-02T13:23:17Z",
+  "name": "xertrov.widerscreen-sample-0.9.0.zip",
+  "size": 21976,
+  "url": "https://github.com/clankercode/ffx-widerscreen/releases/download/v0.9.0/xertrov.widerscreen-sample-0.9.0.zip"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-full-v0.5.4.zip",
+  "size": 38090311,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-full-v0.5.4.zip.provenance.json",
+  "size": 22320,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-full-v0.5.4.zip.sha256",
+  "size": 90,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-full-v0.5.4.zip.sha256"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-mod-v0.5.4.zip",
+  "size": 9139223,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-mod-v0.5.4.zip.provenance.json",
+  "size": 13913,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-parry-mod",
+  "tag": "v0.5.4",
+  "published": "2026-10-25T05:15:48Z",
+  "name": "fhparry-mod-v0.5.4.zip.sha256",
+  "size": 89,
+  "url": "https://github.com/Exoridus/ffx-parry-mod/releases/download/v0.5.4/fhparry-mod-v0.5.4.zip.sha256"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-full-v0.2.0.zip",
+  "size": 29002652,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-full-v0.2.0.zip.provenance.json",
+  "size": 12235,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-full-v0.2.0.zip.sha256",
+  "size": 88,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-full-v0.2.0.zip.sha256"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-mod-v0.2.0.zip",
+  "size": 52015,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-mod-v0.2.0.zip.provenance.json",
+  "size": 5618,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-qol-mod",
+  "tag": "v0.2.0",
+  "published": "2026-10-25T05:03:53Z",
+  "name": "fhqol-mod-v0.2.0.zip.sha256",
+  "size": 87,
+  "url": "https://github.com/Exoridus/ffx-qol-mod/releases/download/v0.2.0/fhqol-mod-v0.2.0.zip.sha256"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "ffmpeg-8.0.1-source.tar.xz",
+  "size": 11388848,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/ffmpeg-8.0.1-source.tar.xz"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "ffmpeg-8.0.1-source.tar.xz.sha256",
+  "size": 93,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/ffmpeg-8.0.1-source.tar.xz.sha256"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-full-v0.1.0.zip",
+  "size": 39798943,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-full-v0.1.0.zip.provenance.json",
+  "size": 28897,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-full-v0.1.0.zip.sha256",
+  "size": 88,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-full-v0.1.0.zip.sha256"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-mod-v0.1.0.zip",
+  "size": 10848178,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-mod-v0.1.0.zip.provenance.json",
+  "size": 22140,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip.provenance.json"
+ },
+ {
+  "project": "exoridus-ffx-vrr-mod",
+  "tag": "v0.1.0",
+  "published": "2026-10-25T07:20:09Z",
+  "name": "fhvrr-mod-v0.1.0.zip.sha256",
+  "size": 87,
+  "url": "https://github.com/Exoridus/ffx-vrr-mod/releases/download/v0.1.0/fhvrr-mod-v0.1.0.zip.sha256"
+ },
+ {
+  "project": "fahrenheit-crew-fh-mods-efp",
+  "tag": "v1.0.0",
+  "published": "2026-12-18T00:52:36Z",
+  "name": "fhefp_release_v1.0.0.zip",
+  "size": 25366,
+  "url": "https://github.com/fahrenheit-crew/fh-mods-efp/releases/download/v1.0.0/fhefp_release_v1.0.0.zip"
+ },
+ {
+  "project": "hannibalsnekter-ffxspeedrunmod",
+  "tag": "v1.8.1",
+  "published": "2026-11-26T10:24:59Z",
+  "name": "FFXSpeedrunMod.exe",
+  "size": 13499932,
+  "url": "https://github.com/HannibalSnekter/FFXSpeedrunMod/releases/download/v1.8.1/FFXSpeedrunMod.exe"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX.7z",
+  "size": 14710638,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_1.7z",
+  "size": 14746952,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_1.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_2.7z",
+  "size": 15164862,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_2.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_3.7z",
+  "size": 14343032,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_3.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_4.7z",
+  "size": 13921072,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_4.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_5.7z",
+  "size": 13939156,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_5.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_7.7z",
+  "size": 13861032,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_7.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_8.7z",
+  "size": 13898297,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_8.7z"
+ },
+ {
+  "project": "kaldaien-unx",
+  "tag": "unx_091",
+  "published": "2017-10-30T08:50:06Z",
+  "name": "UnX_0_9_1_9.7z",
+  "size": 13967265,
+  "url": "https://github.com/Kaldaien/UnX/releases/download/unx_091/UnX_0_9_1_9.7z"
+ },
+ {
+  "project": "mrpapa987-ffx-vr",
   "tag": "v0.2.0-alpha.2",
   "published": "2026-12-22T21:40:43Z",
   "name": "ffx-vr-0.2.0-alpha.2.zip",
@@ -664,7 +480,7 @@
   "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffx-vr-0.2.0-alpha.2.zip"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
+  "project": "mrpapa987-ffx-vr",
   "tag": "v0.2.0-alpha.2",
   "published": "2026-12-22T21:40:43Z",
   "name": "ffx-vr-0.2.0-alpha.2.zip.sha256",
@@ -672,7 +488,15 @@
   "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffx-vr-0.2.0-alpha.2.zip.sha256"
  },
  {
-  "repo": "mrpapa987/ffx-vr",
+  "project": "mrpapa987-ffx-vr",
+  "tag": "v0.2.0-alpha.2",
+  "published": "2026-12-22T21:40:43Z",
+  "name": "ffxvr-target-art-0.2.0-alpha.2.zip",
+  "size": 6262782,
+  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr-target-art-0.2.0-alpha.2.zip"
+ },
+ {
+  "project": "mrpapa987-ffx-vr",
   "tag": "v0.2.0-alpha.2",
   "published": "2026-12-22T21:40:43Z",
   "name": "ffxvr-target-art-0.2.0-alpha.2.zip.sha256",
@@ -680,47 +504,31 @@
   "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr-target-art-0.2.0-alpha.2.zip.sha256"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
-  "tag": "0.3.1-beta.1",
-  "published": "2026-10-28T07:18:17Z",
-  "name": "Spira-Reforged-0.3.1-release-notes.md",
-  "size": 1727,
-  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release-notes.md"
+  "project": "mrpapa987-ffx-vr",
+  "tag": "v0.2.0-alpha.2",
+  "published": "2026-12-22T21:40:43Z",
+  "name": "ffxvr.zip",
+  "size": 4572465,
+  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr.zip"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
-  "tag": "0.3.1-beta.1",
-  "published": "2026-10-28T07:18:17Z",
-  "name": "Spira-Reforged-0.3.1-Magus-hotfix.zip",
-  "size": 2948,
-  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-Magus-hotfix.zip"
+  "project": "mrpapa987-ffx-vr",
+  "tag": "v0.2.0-alpha.2",
+  "published": "2026-12-22T21:40:43Z",
+  "name": "ffxvr.zip.sha256",
+  "size": 77,
+  "url": "https://github.com/mrpapa987/ffx-vr/releases/download/v0.2.0-alpha.2/ffxvr.zip.sha256"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
-  "tag": "0.3.1-beta.1",
-  "published": "2026-10-28T07:18:17Z",
-  "name": "Spira-Reforged-0.3.1-data.zip",
-  "size": 348094195,
-  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-data.zip"
+  "project": "theshro-ffx-true-break-damage-limit",
+  "tag": "v1.0",
+  "published": "2026-11-23T11:04:15Z",
+  "name": "True-Break-Damage-Limit-v1.0.zip",
+  "size": 87774,
+  "url": "https://github.com/TheShro/FFX-True-Break-Damage-Limit/releases/download/v1.0/True-Break-Damage-Limit-v1.0.zip"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
-  "tag": "0.3.1-beta.1",
-  "published": "2026-10-28T07:18:17Z",
-  "name": "Spira-Reforged-0.3.0-to-0.3.1-delta.fmx",
-  "size": 3400,
-  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.0-to-0.3.1-delta.fmx"
- },
- {
-  "repo": "WanxTitanx/ffx-spira-reforged",
-  "tag": "0.3.1-beta.1",
-  "published": "2026-10-28T07:18:17Z",
-  "name": "Spira-Reforged-0.3.1-snapshot.fmx",
-  "size": 354893965,
-  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-snapshot.fmx"
- },
- {
-  "repo": "WanxTitanx/ffx-spira-reforged",
+  "project": "wanxtitanx-ffx-spira-reforged",
   "tag": "0.3.1-beta.1",
   "published": "2026-10-28T07:18:17Z",
   "name": "inventory.json",
@@ -728,7 +536,7 @@
   "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/inventory.json"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
+  "project": "wanxtitanx-ffx-spira-reforged",
   "tag": "0.3.1-beta.1",
   "published": "2026-10-28T07:18:17Z",
   "name": "SHA256SUMS",
@@ -736,7 +544,39 @@
   "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/SHA256SUMS"
  },
  {
-  "repo": "WanxTitanx/ffx-spira-reforged",
+  "project": "wanxtitanx-ffx-spira-reforged",
+  "tag": "0.3.1-beta.1",
+  "published": "2026-10-28T07:18:17Z",
+  "name": "Spira-Reforged-0.3.0-to-0.3.1-delta.fmx",
+  "size": 3400,
+  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.0-to-0.3.1-delta.fmx"
+ },
+ {
+  "project": "wanxtitanx-ffx-spira-reforged",
+  "tag": "0.3.1-beta.1",
+  "published": "2026-10-28T07:18:17Z",
+  "name": "Spira-Reforged-0.3.1-data.zip",
+  "size": 348094195,
+  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-data.zip"
+ },
+ {
+  "project": "wanxtitanx-ffx-spira-reforged",
+  "tag": "0.3.1-beta.1",
+  "published": "2026-10-28T07:18:17Z",
+  "name": "Spira-Reforged-0.3.1-Magus-hotfix.zip",
+  "size": 2948,
+  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-Magus-hotfix.zip"
+ },
+ {
+  "project": "wanxtitanx-ffx-spira-reforged",
+  "tag": "0.3.1-beta.1",
+  "published": "2026-10-28T07:18:17Z",
+  "name": "Spira-Reforged-0.3.1-release-notes.md",
+  "size": 1727,
+  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release-notes.md"
+ },
+ {
+  "project": "wanxtitanx-ffx-spira-reforged",
   "tag": "0.3.1-beta.1",
   "published": "2026-10-28T07:18:17Z",
   "name": "Spira-Reforged-0.3.1-release.json",
@@ -744,15 +584,167 @@
   "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-release.json"
  },
  {
-  "repo": "ybadragon/ffx-randomizer",
-  "tag": "v0.3.1",
-  "published": "2026-10-21T00:54:54Z",
-  "name": "FFX-Randomizer-v0.3.1.exe",
-  "size": 66033019,
-  "url": "https://github.com/ybadragon/ffx-randomizer/releases/download/v0.3.1/FFX-Randomizer-v0.3.1.exe"
+  "project": "wanxtitanx-ffx-spira-reforged",
+  "tag": "0.3.1-beta.1",
+  "published": "2026-10-28T07:18:17Z",
+  "name": "Spira-Reforged-0.3.1-snapshot.fmx",
+  "size": 354893965,
+  "url": "https://github.com/WanxTitanx/ffx-spira-reforged/releases/download/0.3.1-beta.1/Spira-Reforged-0.3.1-snapshot.fmx"
  },
  {
-  "repo": "shea093/FFX-2-Remaster-Randomizer",
+  "project": "xenusvale-seymour-reborn",
+  "tag": "v1.0.2",
+  "published": "2024-09-16T22:25:07Z",
+  "name": "Seymour.Reborn.zip",
+  "size": 164233523,
+  "url": "https://github.com/XenusVale/seymour-reborn/releases/download/v1.0.2/Seymour.Reborn.zip"
+ },
+ {
+  "project": "xenusvale-sin-reborn",
+  "tag": "v1.0.1",
+  "published": "2024-09-16T21:59:38Z",
+  "name": "Sin.Reborn.exe",
+  "size": 923648,
+  "url": "https://github.com/XenusVale/sin-reborn/releases/download/v1.0.1/Sin.Reborn.exe"
+ },
+ {
+  "project": "xenusvale-sin-unleashed",
+  "tag": "v1.0.1",
+  "published": "2024-09-16T22:41:56Z",
+  "name": "SinUnleashed.exe",
+  "size": 406016,
+  "url": "https://github.com/XenusVale/sin-unleashed/releases/download/v1.0.1/SinUnleashed.exe"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.bug-fixes-0.1.0.zip",
+  "size": 66715,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.bug-fixes-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.debug-revival-0.1.0.zip",
+  "size": 216911,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.debug-revival-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.fps-unlock-0.1.0.zip",
+  "size": 153999,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.fps-unlock-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.modern-minimap-0.1.0.zip",
+  "size": 86758,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.modern-minimap-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.no-hd-post-effects-0.1.0.zip",
+  "size": 66526,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.no-hd-post-effects-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-aspect-ratio-0.1.0.zip",
+  "size": 68539,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-aspect-ratio-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-bundle-0.1.0.zip",
+  "size": 2786663,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-bundle-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-characters-0.1.0.zip",
+  "size": 2117300,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-characters-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-effects-0.1.0.zip",
+  "size": 2111847,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-effects-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-game-feel-0.1.0.zip",
+  "size": 66484,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-game-feel-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-interface-0.1.0.zip",
+  "size": 2184189,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-interface-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-lighting-0.1.0.zip",
+  "size": 2116380,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-lighting-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-maps-0.1.0.zip",
+  "size": 2112074,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-maps-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-movies-0.1.0.zip",
+  "size": 2112676,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-movies-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-music-engine-0.1.0.zip",
+  "size": 2372648,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-music-engine-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-mods",
+  "tag": "v0.1.0",
+  "published": "2026-11-10T01:07:33Z",
+  "name": "yuta.ps2-soundtrack-0.1.0.zip",
+  "size": 2113751,
+  "url": "https://github.com/yutamago/ffx-mods/releases/download/v0.1.0/yuta.ps2-soundtrack-0.1.0.zip"
+ },
+ {
+  "project": "shea093-ffx-2-remaster-randomizer",
   "tag": "0.1.51",
   "published": "2022-06-21T00:36:04Z",
   "name": "FFX-2.Randomizer.0.1.51.exe",
@@ -760,7 +752,15 @@
   "url": "https://github.com/shea093/FFX-2-Remaster-Randomizer/releases/download/0.1.51/FFX-2.Randomizer.0.1.51.exe"
  },
  {
-  "repo": "deymon28/FFX-trans",
+  "project": "ybadragon-ffx-randomizer",
+  "tag": "v0.3.1",
+  "published": "2026-10-21T00:54:54Z",
+  "name": "FFX-Randomizer-v0.3.1.exe",
+  "size": 66033019,
+  "url": "https://github.com/ybadragon/ffx-randomizer/releases/download/v0.3.1/FFX-Randomizer-v0.3.1.exe"
+ },
+ {
+  "project": "deymon28-ffx-trans",
   "tag": "v1.0.0",
   "published": "2026-10-03T01:39:44Z",
   "name": "FFX-trans-v1.0.0.zip",
@@ -768,7 +768,7 @@
   "url": "https://github.com/deymon28/FFX-trans/releases/download/v1.0.0/FFX-trans-v1.0.0.zip"
  },
  {
-  "repo": "deymon28/FFX-trans",
+  "project": "deymon28-ffx-trans",
   "tag": "v1.0.0",
   "published": "2026-10-03T01:39:44Z",
   "name": "FFX-trans-v1.0.0.zip.sha256",
@@ -776,71 +776,7 @@
   "url": "https://github.com/deymon28/FFX-trans/releases/download/v1.0.0/FFX-trans-v1.0.0.zip.sha256"
  },
  {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "ffx-ptbr-v0.2.0-beta.1.zip",
-  "size": 12688481,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1.zip"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "ffx-ptbr-v0.2.0-beta.1.fmx",
-  "size": 12575019,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1.fmx"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "inventory.json",
-  "size": 241924,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/inventory.json"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "publisher-input.json",
-  "size": 1863,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/publisher-input.json"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "release.json",
-  "size": 2942,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/release.json"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "SHA256SUMS",
-  "size": 539,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/SHA256SUMS"
- },
- {
-  "repo": "WanxTitanx/ffx-translation-ptbr",
-  "tag": "v0.2.0-beta.1",
-  "published": "2026-10-28T00:17:12Z",
-  "name": "ffx-ptbr-v0.2.0-beta.1-release-notes.md",
-  "size": 7574,
-  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1-release-notes.md"
- },
- {
-  "repo": "ManoXande/FFX-2-Traducao-PT-BR",
-  "tag": "v1.2",
-  "published": "2026-10-31T13:08:59Z",
-  "name": "SHA256SUMS.txt",
-  "size": 191,
-  "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR/releases/download/v1.2/SHA256SUMS.txt"
- },
- {
-  "repo": "ManoXande/FFX-2-Traducao-PT-BR",
+  "project": "manoxande-ffx-2-traducao-pt-br",
   "tag": "v1.2",
   "published": "2026-10-31T13:08:59Z",
   "name": "FFX-2-Traducao-PT-BR-v1.2.zip",
@@ -848,7 +784,7 @@
   "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX-2-Traducao-PT-BR-v1.2.zip"
  },
  {
-  "repo": "ManoXande/FFX-2-Traducao-PT-BR",
+  "project": "manoxande-ffx-2-traducao-pt-br",
   "tag": "v1.2",
   "published": "2026-10-31T13:08:59Z",
   "name": "FFX2-Traducao-PTBR-Setup.exe",
@@ -856,7 +792,71 @@
   "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR/releases/download/v1.2/FFX2-Traducao-PTBR-Setup.exe"
  },
  {
-  "repo": "PhilipArmstead/FFX-Trainer",
+  "project": "manoxande-ffx-2-traducao-pt-br",
+  "tag": "v1.2",
+  "published": "2026-10-31T13:08:59Z",
+  "name": "SHA256SUMS.txt",
+  "size": 191,
+  "url": "https://github.com/ManoXande/FFX-2-Traducao-PT-BR/releases/download/v1.2/SHA256SUMS.txt"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "ffx-ptbr-v0.2.0-beta.1-release-notes.md",
+  "size": 7574,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1-release-notes.md"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "ffx-ptbr-v0.2.0-beta.1.fmx",
+  "size": 12575019,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1.fmx"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "ffx-ptbr-v0.2.0-beta.1.zip",
+  "size": 12688481,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/ffx-ptbr-v0.2.0-beta.1.zip"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "inventory.json",
+  "size": 241924,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/inventory.json"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "publisher-input.json",
+  "size": 1863,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/publisher-input.json"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "release.json",
+  "size": 2942,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/release.json"
+ },
+ {
+  "project": "wanxtitanx-ffx-translation-ptbr",
+  "tag": "v0.2.0-beta.1",
+  "published": "2026-10-28T00:17:12Z",
+  "name": "SHA256SUMS",
+  "size": 539,
+  "url": "https://github.com/WanxTitanx/ffx-translation-ptbr/releases/download/v0.2.0-beta.1/SHA256SUMS"
+ },
+ {
+  "project": "philiparmstead-ffx-trainer",
   "tag": "v0.9.0",
   "published": "2025-06-02T12:19:48Z",
   "name": "FFXTrainer.exe",
@@ -864,63 +864,15 @@
   "url": "https://github.com/PhilipArmstead/FFX-Trainer/releases/download/v0.9.0/FFXTrainer.exe"
  },
  {
-  "repo": "michivi/vbf-fs",
-  "tag": "v1.0.0-alpha",
-  "published": "2020-09-27T13:07:32Z",
-  "name": "bin-windows.tar.gz",
-  "size": 1366007,
-  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-windows.tar.gz"
+  "project": "bitpatty-ffx-checksum-repair-tool",
+  "tag": "1.0.0",
+  "published": "2018-12-01T22:32:28Z",
+  "name": "FFXChecksumRepairTool.zip",
+  "size": 39213,
+  "url": "https://github.com/BitPatty/ffx-checksum-repair-tool/releases/download/1.0.0/FFXChecksumRepairTool.zip"
  },
  {
-  "repo": "michivi/vbf-fs",
-  "tag": "v1.0.0-alpha",
-  "published": "2020-09-27T13:07:32Z",
-  "name": "haddock.tar.gz",
-  "size": 1741892,
-  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/haddock.tar.gz"
- },
- {
-  "repo": "michivi/vbf-fs",
-  "tag": "v1.0.0-alpha",
-  "published": "2020-09-27T13:07:32Z",
-  "name": "bin-x86_64-unknown-linux-gnu.ubuntu-18.04.tar.gz",
-  "size": 2149435,
-  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-x86_64-unknown-linux-gnu.ubuntu-18.04.tar.gz"
- },
- {
-  "repo": "michivi/vbf-fs",
-  "tag": "v1.0.0-alpha",
-  "published": "2020-09-27T13:07:32Z",
-  "name": "vbf-fs-0.1.0.0.tar.gz",
-  "size": 15093,
-  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/vbf-fs-0.1.0.0.tar.gz"
- },
- {
-  "repo": "michivi/vbf-fs",
-  "tag": "v1.0.0-alpha",
-  "published": "2020-09-27T13:07:32Z",
-  "name": "bin-x86_64-apple-darwin19.tar.gz",
-  "size": 1333648,
-  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-x86_64-apple-darwin19.tar.gz"
- },
- {
-  "repo": "osdanova/FFXProjectEditor",
-  "tag": "Release_1.2",
-  "published": "2025-02-23T11:35:00Z",
-  "name": "FFXProjectEditor_win-x64.exe",
-  "size": 94376742,
-  "url": "https://github.com/osdanova/FFXProjectEditor/releases/download/Release_1.2/FFXProjectEditor_win-x64.exe"
- },
- {
-  "repo": "osdanova/FFXProjectEditor",
-  "tag": "Release_1.2",
-  "published": "2025-02-23T11:35:00Z",
-  "name": "FFXProjectEditor_linux-x64",
-  "size": 89446398,
-  "url": "https://github.com/osdanova/FFXProjectEditor/releases/download/Release_1.2/FFXProjectEditor_linux-x64"
- },
- {
-  "repo": "CheyckHildebrand/Spira-Modifier",
+  "project": "cheyckhildebrand-spira-modifier",
   "tag": "SpiraModifier",
   "published": "2026-07-31T14:39:07Z",
   "name": "SpiraModifier.exe",
@@ -928,87 +880,7 @@
   "url": "https://github.com/CheyckHildebrand/Spira-Modifier/releases/download/SpiraModifier/SpiraModifier.exe"
  },
  {
-  "repo": "NfgOdin/Spira_Text_Tool",
-  "tag": "v1.2.0",
-  "published": "2026-10-30T23:01:23Z",
-  "name": "FFX_Text_Tool.zip",
-  "size": 12770800,
-  "url": "https://github.com/NfgOdin/Spira_Text_Tool/releases/download/v1.2.0/FFX_Text_Tool.zip"
- },
- {
-  "repo": "NfgOdin/FFX_AI_Tool",
-  "tag": "v1.2.0",
-  "published": "2026-10-20T01:11:03Z",
-  "name": "FFX_AI_Tool.zip",
-  "size": 12809620,
-  "url": "https://github.com/NfgOdin/FFX_AI_Tool/releases/download/v1.2.0/FFX_AI_Tool.zip"
- },
- {
-  "repo": "NfgOdin/FFX_Sphere_Grid_Tool",
-  "tag": "v1.0.0",
-  "published": "2026-06-26T00:52:40Z",
-  "name": "FFX_Sphere_Grid_Tool.zip",
-  "size": 12417608,
-  "url": "https://github.com/NfgOdin/FFX_Sphere_Grid_Tool/releases/download/v1.0.0/FFX_Sphere_Grid_Tool.zip"
- },
- {
-  "repo": "NfgOdin/FFX_Audio_Tool",
-  "tag": "v1.0.0",
-  "published": "2026-06-26T00:48:55Z",
-  "name": "FFX_Audio_Tool.zip",
-  "size": 52255040,
-  "url": "https://github.com/NfgOdin/FFX_Audio_Tool/releases/download/v1.0.0/FFX_Audio_Tool.zip"
- },
- {
-  "repo": "NfgOdin/FFX_Shop_Tool",
-  "tag": "v1.0.0",
-  "published": "2026-06-26T00:42:18Z",
-  "name": "FFX_Shop_Tool.zip",
-  "size": 12547868,
-  "url": "https://github.com/NfgOdin/FFX_Shop_Tool/releases/download/v1.0.0/FFX_Shop_Tool.zip"
- },
- {
-  "repo": "NfgOdin/FFX-Phyre-Tool",
-  "tag": "v3.0.0",
-  "published": "2026-06-25T23:58:16Z",
-  "name": "FFX_Phyre_Tool.zip",
-  "size": 69043667,
-  "url": "https://github.com/NfgOdin/FFX-Phyre-Tool/releases/download/v3.0.0/FFX_Phyre_Tool.zip"
- },
- {
-  "repo": "yutamago/ffx-atel-sharp",
-  "tag": "v0.1.0-alpha.1",
-  "published": "2026-11-10T10:17:40Z",
-  "name": "AtelSharp.Sdk.0.1.0-alpha.1.nupkg",
-  "size": 5181282,
-  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/AtelSharp.Sdk.0.1.0-alpha.1.nupkg"
- },
- {
-  "repo": "yutamago/ffx-atel-sharp",
-  "tag": "v0.1.0-alpha.1",
-  "published": "2026-11-10T10:17:40Z",
-  "name": "atel-text-rider-0.1.0.zip",
-  "size": 47099,
-  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/atel-text-rider-0.1.0.zip"
- },
- {
-  "repo": "yutamago/ffx-atel-sharp",
-  "tag": "v0.1.0-alpha.1",
-  "published": "2026-11-10T10:17:40Z",
-  "name": "AtelSharp.Templates.0.1.0-alpha.1.nupkg",
-  "size": 11020,
-  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/AtelSharp.Templates.0.1.0-alpha.1.nupkg"
- },
- {
-  "repo": "yutamago/ffx-atel-sharp",
-  "tag": "v0.1.0-alpha.1",
-  "published": "2026-11-10T10:17:40Z",
-  "name": "atel-text-vscode-0.1.0.vsix",
-  "size": 12796,
-  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/atel-text-vscode-0.1.0.vsix"
- },
- {
-  "repo": "HeartlessSeph/FFX_EBP_Model_Replacer",
+  "project": "heartlessseph-ffx-ebp-model-replacer",
   "tag": "1.0",
   "published": "2023-10-09T06:17:04Z",
   "name": "EBP_Model_Replace.exe",
@@ -1016,31 +888,111 @@
   "url": "https://github.com/HeartlessSeph/FFX_EBP_Model_Replacer/releases/download/1.0/EBP_Model_Replace.exe"
  },
  {
-  "repo": "WanxTitanx/ffx-editor-releases",
-  "tag": "prerequisites",
-  "published": "2026-11-10T15:06:01Z",
-  "name": "MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
-  "size": 212949712,
-  "url": "https://github.com/WanxTitanx/ffx-editor-releases/releases/download/prerequisites/MicrosoftEdgeWebView2RuntimeInstallerX64.exe"
+  "project": "michivi-vbf-fs",
+  "tag": "v1.0.0-alpha",
+  "published": "2020-09-27T13:07:32Z",
+  "name": "bin-windows.tar.gz",
+  "size": 1366007,
+  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-windows.tar.gz"
  },
  {
-  "repo": "WanxTitanx/ffx-editor-releases",
-  "tag": "prerequisites",
-  "published": "2026-11-10T15:06:01Z",
-  "name": "webview2.sha256",
-  "size": 111,
-  "url": "https://github.com/WanxTitanx/ffx-editor-releases/releases/download/prerequisites/webview2.sha256"
+  "project": "michivi-vbf-fs",
+  "tag": "v1.0.0-alpha",
+  "published": "2020-09-27T13:07:32Z",
+  "name": "bin-x86_64-apple-darwin19.tar.gz",
+  "size": 1333648,
+  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-x86_64-apple-darwin19.tar.gz"
  },
  {
-  "repo": "trowgundam/Untitled-Project-X-Config",
-  "tag": "0.1.2",
-  "published": "2016-05-18T06:28:15Z",
-  "name": "Untitled.Project.X.Config.zip",
-  "size": 16199,
-  "url": "https://github.com/trowgundam/Untitled-Project-X-Config/releases/download/0.1.2/Untitled.Project.X.Config.zip"
+  "project": "michivi-vbf-fs",
+  "tag": "v1.0.0-alpha",
+  "published": "2020-09-27T13:07:32Z",
+  "name": "bin-x86_64-unknown-linux-gnu.ubuntu-18.04.tar.gz",
+  "size": 2149435,
+  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/bin-x86_64-unknown-linux-gnu.ubuntu-18.04.tar.gz"
  },
  {
-  "repo": "the1corrupted/ffx-save-editor-all-platform",
+  "project": "michivi-vbf-fs",
+  "tag": "v1.0.0-alpha",
+  "published": "2020-09-27T13:07:32Z",
+  "name": "haddock.tar.gz",
+  "size": 1741892,
+  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/haddock.tar.gz"
+ },
+ {
+  "project": "michivi-vbf-fs",
+  "tag": "v1.0.0-alpha",
+  "published": "2020-09-27T13:07:32Z",
+  "name": "vbf-fs-0.1.0.0.tar.gz",
+  "size": 15093,
+  "url": "https://github.com/michivi/vbf-fs/releases/download/v1.0.0-alpha/vbf-fs-0.1.0.0.tar.gz"
+ },
+ {
+  "project": "nfgodin-ffx-ai-tool",
+  "tag": "v1.2.0",
+  "published": "2026-10-20T01:11:03Z",
+  "name": "FFX_AI_Tool.zip",
+  "size": 12809620,
+  "url": "https://github.com/NfgOdin/FFX_AI_Tool/releases/download/v1.2.0/FFX_AI_Tool.zip"
+ },
+ {
+  "project": "nfgodin-ffx-audio-tool",
+  "tag": "v1.0.0",
+  "published": "2026-06-26T00:48:55Z",
+  "name": "FFX_Audio_Tool.zip",
+  "size": 52255040,
+  "url": "https://github.com/NfgOdin/FFX_Audio_Tool/releases/download/v1.0.0/FFX_Audio_Tool.zip"
+ },
+ {
+  "project": "nfgodin-ffx-phyre-tool",
+  "tag": "v3.0.0",
+  "published": "2026-06-25T23:58:16Z",
+  "name": "FFX_Phyre_Tool.zip",
+  "size": 69043667,
+  "url": "https://github.com/NfgOdin/FFX-Phyre-Tool/releases/download/v3.0.0/FFX_Phyre_Tool.zip"
+ },
+ {
+  "project": "nfgodin-ffx-shop-tool",
+  "tag": "v1.0.0",
+  "published": "2026-06-26T00:42:18Z",
+  "name": "FFX_Shop_Tool.zip",
+  "size": 12547868,
+  "url": "https://github.com/NfgOdin/FFX_Shop_Tool/releases/download/v1.0.0/FFX_Shop_Tool.zip"
+ },
+ {
+  "project": "nfgodin-ffx-sphere-grid-tool",
+  "tag": "v1.0.0",
+  "published": "2026-06-26T00:52:40Z",
+  "name": "FFX_Sphere_Grid_Tool.zip",
+  "size": 12417608,
+  "url": "https://github.com/NfgOdin/FFX_Sphere_Grid_Tool/releases/download/v1.0.0/FFX_Sphere_Grid_Tool.zip"
+ },
+ {
+  "project": "nfgodin-spira-text-tool",
+  "tag": "v1.2.0",
+  "published": "2026-10-30T23:01:23Z",
+  "name": "FFX_Text_Tool.zip",
+  "size": 12770800,
+  "url": "https://github.com/NfgOdin/Spira_Text_Tool/releases/download/v1.2.0/FFX_Text_Tool.zip"
+ },
+ {
+  "project": "osdanova-ffxprojecteditor",
+  "tag": "Release_1.2",
+  "published": "2025-02-23T11:35:00Z",
+  "name": "FFXProjectEditor_linux-x64",
+  "size": 89446398,
+  "url": "https://github.com/osdanova/FFXProjectEditor/releases/download/Release_1.2/FFXProjectEditor_linux-x64"
+ },
+ {
+  "project": "osdanova-ffxprojecteditor",
+  "tag": "Release_1.2",
+  "published": "2025-02-23T11:35:00Z",
+  "name": "FFXProjectEditor_win-x64.exe",
+  "size": 94376742,
+  "url": "https://github.com/osdanova/FFXProjectEditor/releases/download/Release_1.2/FFXProjectEditor_win-x64.exe"
+ },
+ {
+  "project": "the1corrupted-ffx-save-editor-all-platform",
   "tag": "v0.2.0",
   "published": "2026-12-23T13:59:13Z",
   "name": "ffx-save-editor-v0.2.0-linux-x86_64.tar.gz",
@@ -1048,15 +1000,7 @@
   "url": "https://github.com/the1corrupted/ffx-save-editor-all-platform/releases/download/v0.2.0/ffx-save-editor-v0.2.0-linux-x86_64.tar.gz"
  },
  {
-  "repo": "the1corrupted/ffx-save-editor-all-platform",
-  "tag": "v0.2.0",
-  "published": "2026-12-23T13:59:13Z",
-  "name": "THIRD_PARTY_LICENSES.txt",
-  "size": 38996,
-  "url": "https://github.com/the1corrupted/ffx-save-editor-all-platform/releases/download/v0.2.0/THIRD_PARTY_LICENSES.txt"
- },
- {
-  "repo": "the1corrupted/ffx-save-editor-all-platform",
+  "project": "the1corrupted-ffx-save-editor-all-platform",
   "tag": "v0.2.0",
   "published": "2026-12-23T13:59:13Z",
   "name": "ffx-save-editor-v0.2.0-windows-x86_64.exe",
@@ -1064,11 +1008,67 @@
   "url": "https://github.com/the1corrupted/ffx-save-editor-all-platform/releases/download/v0.2.0/ffx-save-editor-v0.2.0-windows-x86_64.exe"
  },
  {
-  "repo": "BitPatty/ffx-checksum-repair-tool",
-  "tag": "1.0.0",
-  "published": "2018-12-01T22:32:28Z",
-  "name": "FFXChecksumRepairTool.zip",
-  "size": 39213,
-  "url": "https://github.com/BitPatty/ffx-checksum-repair-tool/releases/download/1.0.0/FFXChecksumRepairTool.zip"
+  "project": "the1corrupted-ffx-save-editor-all-platform",
+  "tag": "v0.2.0",
+  "published": "2026-12-23T13:59:13Z",
+  "name": "THIRD_PARTY_LICENSES.txt",
+  "size": 38996,
+  "url": "https://github.com/the1corrupted/ffx-save-editor-all-platform/releases/download/v0.2.0/THIRD_PARTY_LICENSES.txt"
+ },
+ {
+  "project": "trowgundam-untitled-project-x-config",
+  "tag": "0.1.2",
+  "published": "2016-05-18T06:28:15Z",
+  "name": "Untitled.Project.X.Config.zip",
+  "size": 16199,
+  "url": "https://github.com/trowgundam/Untitled-Project-X-Config/releases/download/0.1.2/Untitled.Project.X.Config.zip"
+ },
+ {
+  "project": "wanxtitanx-ffx-editor-releases",
+  "tag": "prerequisites",
+  "published": "2026-11-10T15:06:01Z",
+  "name": "MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
+  "size": 212949712,
+  "url": "https://github.com/WanxTitanx/ffx-editor-releases/releases/download/prerequisites/MicrosoftEdgeWebView2RuntimeInstallerX64.exe"
+ },
+ {
+  "project": "wanxtitanx-ffx-editor-releases",
+  "tag": "prerequisites",
+  "published": "2026-11-10T15:06:01Z",
+  "name": "webview2.sha256",
+  "size": 111,
+  "url": "https://github.com/WanxTitanx/ffx-editor-releases/releases/download/prerequisites/webview2.sha256"
+ },
+ {
+  "project": "yutamago-ffx-atel-sharp",
+  "tag": "v0.1.0-alpha.1",
+  "published": "2026-11-10T10:17:40Z",
+  "name": "atel-text-rider-0.1.0.zip",
+  "size": 47099,
+  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/atel-text-rider-0.1.0.zip"
+ },
+ {
+  "project": "yutamago-ffx-atel-sharp",
+  "tag": "v0.1.0-alpha.1",
+  "published": "2026-11-10T10:17:40Z",
+  "name": "atel-text-vscode-0.1.0.vsix",
+  "size": 12796,
+  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/atel-text-vscode-0.1.0.vsix"
+ },
+ {
+  "project": "yutamago-ffx-atel-sharp",
+  "tag": "v0.1.0-alpha.1",
+  "published": "2026-11-10T10:17:40Z",
+  "name": "AtelSharp.Sdk.0.1.0-alpha.1.nupkg",
+  "size": 5181282,
+  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/AtelSharp.Sdk.0.1.0-alpha.1.nupkg"
+ },
+ {
+  "project": "yutamago-ffx-atel-sharp",
+  "tag": "v0.1.0-alpha.1",
+  "published": "2026-11-10T10:17:40Z",
+  "name": "AtelSharp.Templates.0.1.0-alpha.1.nupkg",
+  "size": 11020,
+  "url": "https://github.com/yutamago/ffx-atel-sharp/releases/download/v0.1.0-alpha.1/AtelSharp.Templates.0.1.0-alpha.1.nupkg"
  }
 ]

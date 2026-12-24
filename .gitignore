@@ -1,2 +1,3 @@
 /releases/
 /nexus-downloads/
+__pycache__/

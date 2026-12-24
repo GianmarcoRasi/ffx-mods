@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def fetch(a):
-    dest = ROOT / "releases" / a["repo"].replace("/", "__") / a["tag"].replace("/", "_") / a["name"]
+    dest = ROOT / "releases" / a["project"] / a["tag"].replace("/", "_") / a["name"]
     if dest.exists() and dest.stat().st_size == a["size"]:
         return None
     part = dest.with_name(dest.name + ".part")
@@ -27,7 +27,7 @@ def fetch(a):
             return None
         except OSError as e:
             error = e
-    return f"{a['repo']} {a['name']}: {error}"
+    return f"{a['project']} {a['name']}: {error}"
 
 
 assets = json.loads((ROOT / "catalogue" / "releases.json").read_text(encoding="utf-8"))

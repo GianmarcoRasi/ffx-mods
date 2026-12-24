@@ -1,348 +1,348 @@
-[submodule "loaders/fahrenheit-crew__fahrenheit"]
-	path = loaders/fahrenheit-crew__fahrenheit
+[submodule "loaders/fahrenheit-crew-fahrenheit"]
+	path = loaders/fahrenheit-crew-fahrenheit
 	url = https://github.com/fahrenheit-crew/fahrenheit.git
 	shallow = true
-[submodule "loaders/ffgriever__ffx-x-2-hd-external-file-loader"]
-	path = loaders/ffgriever__ffx-x-2-hd-external-file-loader
+[submodule "loaders/ffgriever-ffx-x-2-hd-external-file-loader"]
+	path = loaders/ffgriever-ffx-x-2-hd-external-file-loader
 	url = https://gitlab.com/ffgriever/ffx-x-2-hd-external-file-loader.git
 	shallow = true
-[submodule "loaders/NfgOdin__Spira_Mod_Manager"]
-	path = loaders/NfgOdin__Spira_Mod_Manager
+[submodule "loaders/nfgodin-spira-mod-manager"]
+	path = loaders/nfgodin-spira-mod-manager
 	url = https://github.com/NfgOdin/Spira_Mod_Manager.git
 	shallow = true
-[submodule "loaders/WanxTitanx__ffx-external-file-loader"]
-	path = loaders/WanxTitanx__ffx-external-file-loader
+[submodule "loaders/wanxtitanx-ffx-external-file-loader"]
+	path = loaders/wanxtitanx-ffx-external-file-loader
 	url = https://github.com/WanxTitanx/ffx-external-file-loader.git
 	shallow = true
-[submodule "loaders/WanxTitanx__ffx-mod-hooks"]
-	path = loaders/WanxTitanx__ffx-mod-hooks
+[submodule "loaders/wanxtitanx-ffx-mod-hooks"]
+	path = loaders/wanxtitanx-ffx-mod-hooks
 	url = https://github.com/WanxTitanx/ffx-mod-hooks.git
 	shallow = true
-[submodule "loaders/WanxTitanx__ffx-mod-launcher-releases"]
-	path = loaders/WanxTitanx__ffx-mod-launcher-releases
+[submodule "loaders/wanxtitanx-ffx-mod-launcher-releases"]
+	path = loaders/wanxtitanx-ffx-mod-launcher-releases
 	url = https://github.com/WanxTitanx/ffx-mod-launcher-releases.git
 	shallow = true
-[submodule "mods/bladestorm360__FFX-X2-Screen-Reader"]
-	path = mods/bladestorm360__FFX-X2-Screen-Reader
+[submodule "mods/bladestorm360-ffx-x2-screen-reader"]
+	path = mods/bladestorm360-ffx-x2-screen-reader
 	url = https://github.com/bladestorm360/FFX-X2-Screen-Reader.git
 	shallow = true
-[submodule "mods/clankercode__ffx-bossbars"]
-	path = mods/clankercode__ffx-bossbars
+[submodule "mods/clankercode-ffx-bossbars"]
+	path = mods/clankercode-ffx-bossbars
 	url = https://github.com/clankercode/ffx-bossbars.git
 	shallow = true
-[submodule "mods/clankercode__ffx-cloisterskip"]
-	path = mods/clankercode__ffx-cloisterskip
+[submodule "mods/clankercode-ffx-cloisterskip"]
+	path = mods/clankercode-ffx-cloisterskip
 	url = https://github.com/clankercode/ffx-cloisterskip.git
 	shallow = true
-[submodule "mods/clankercode__ffx-draw3d"]
-	path = mods/clankercode__ffx-draw3d
+[submodule "mods/clankercode-ffx-draw3d"]
+	path = mods/clankercode-ffx-draw3d
 	url = https://github.com/clankercode/ffx-draw3d.git
 	shallow = true
-[submodule "mods/clankercode__ffx-softreset"]
-	path = mods/clankercode__ffx-softreset
+[submodule "mods/clankercode-ffx-softreset"]
+	path = mods/clankercode-ffx-softreset
 	url = https://github.com/clankercode/ffx-softreset.git
 	shallow = true
-[submodule "mods/clankercode__ffx-widerscreen"]
-	path = mods/clankercode__ffx-widerscreen
+[submodule "mods/clankercode-ffx-widerscreen"]
+	path = mods/clankercode-ffx-widerscreen
 	url = https://github.com/clankercode/ffx-widerscreen.git
 	shallow = true
-[submodule "mods/coderwilson__ffx_blind_access"]
-	path = mods/coderwilson__ffx_blind_access
+[submodule "mods/coderwilson-ffx-blind-access"]
+	path = mods/coderwilson-ffx-blind-access
 	url = https://github.com/coderwilson/ffx_blind_access.git
 	shallow = true
-[submodule "mods/EvelynTSMG__ffx-mods-fantasia"]
-	path = mods/EvelynTSMG__ffx-mods-fantasia
+[submodule "mods/evelyntsmg-ffx-mods-fantasia"]
+	path = mods/evelyntsmg-ffx-mods-fantasia
 	url = https://github.com/EvelynTSMG/ffx-mods-fantasia.git
 	shallow = true
-[submodule "mods/Exoridus__ffx-parry-mod"]
-	path = mods/Exoridus__ffx-parry-mod
+[submodule "mods/exoridus-ffx-parry-mod"]
+	path = mods/exoridus-ffx-parry-mod
 	url = https://github.com/Exoridus/ffx-parry-mod.git
 	shallow = true
-[submodule "mods/Exoridus__ffx-qol-mod"]
-	path = mods/Exoridus__ffx-qol-mod
+[submodule "mods/exoridus-ffx-qol-mod"]
+	path = mods/exoridus-ffx-qol-mod
 	url = https://github.com/Exoridus/ffx-qol-mod.git
 	shallow = true
-[submodule "mods/Exoridus__ffx-vrr-mod"]
-	path = mods/Exoridus__ffx-vrr-mod
+[submodule "mods/exoridus-ffx-vrr-mod"]
+	path = mods/exoridus-ffx-vrr-mod
 	url = https://github.com/Exoridus/ffx-vrr-mod.git
 	shallow = true
-[submodule "mods/fahrenheit-crew__fh-mods-csr"]
-	path = mods/fahrenheit-crew__fh-mods-csr
+[submodule "mods/fahrenheit-crew-fh-mods-csr"]
+	path = mods/fahrenheit-crew-fh-mods-csr
 	url = https://github.com/fahrenheit-crew/fh-mods-csr.git
 	shallow = true
-[submodule "mods/fahrenheit-crew__fh-mods-debug"]
-	path = mods/fahrenheit-crew__fh-mods-debug
+[submodule "mods/fahrenheit-crew-fh-mods-debug"]
+	path = mods/fahrenheit-crew-fh-mods-debug
 	url = https://github.com/fahrenheit-crew/fh-mods-debug.git
 	shallow = true
-[submodule "mods/fahrenheit-crew__fh-mods-efp"]
-	path = mods/fahrenheit-crew__fh-mods-efp
+[submodule "mods/fahrenheit-crew-fh-mods-efp"]
+	path = mods/fahrenheit-crew-fh-mods-efp
 	url = https://github.com/fahrenheit-crew/fh-mods-efp.git
 	shallow = true
-[submodule "mods/fahrenheit-crew__fh-mods-truerng"]
-	path = mods/fahrenheit-crew__fh-mods-truerng
+[submodule "mods/fahrenheit-crew-fh-mods-truerng"]
+	path = mods/fahrenheit-crew-fh-mods-truerng
 	url = https://github.com/fahrenheit-crew/fh-mods-truerng.git
 	shallow = true
-[submodule "mods/HannibalSnekter__FFX_Encounters"]
-	path = mods/HannibalSnekter__FFX_Encounters
+[submodule "mods/hannibalsnekter-ffx-encounters"]
+	path = mods/hannibalsnekter-ffx-encounters
 	url = https://github.com/HannibalSnekter/FFX_Encounters.git
 	shallow = true
-[submodule "mods/HannibalSnekter__FFXSpeedrunMod"]
-	path = mods/HannibalSnekter__FFXSpeedrunMod
+[submodule "mods/hannibalsnekter-ffxspeedrunmod"]
+	path = mods/hannibalsnekter-ffxspeedrunmod
 	url = https://github.com/HannibalSnekter/FFXSpeedrunMod.git
 	shallow = true
-[submodule "mods/Johan4863__ffx-hp-restore"]
-	path = mods/Johan4863__ffx-hp-restore
+[submodule "mods/johan4863-ffx-hp-restore"]
+	path = mods/johan4863-ffx-hp-restore
 	url = https://github.com/Johan4863/ffx-hp-restore.git
 	shallow = true
-[submodule "mods/jshethbright__FFX-60fps"]
-	path = mods/jshethbright__FFX-60fps
+[submodule "mods/jshethbright-ffx-60fps"]
+	path = mods/jshethbright-ffx-60fps
 	url = https://github.com/jshethbright/FFX-60fps.git
 	shallow = true
-[submodule "mods/jshethbright__FFXLipSync"]
-	path = mods/jshethbright__FFXLipSync
+[submodule "mods/jshethbright-ffxlipsync"]
+	path = mods/jshethbright-ffxlipsync
 	url = https://github.com/jshethbright/FFXLipSync.git
 	shallow = true
-[submodule "mods/jshethbright__FFXOptimizations"]
-	path = mods/jshethbright__FFXOptimizations
+[submodule "mods/jshethbright-ffxoptimizations"]
+	path = mods/jshethbright-ffxoptimizations
 	url = https://github.com/jshethbright/FFXOptimizations.git
 	shallow = true
-[submodule "mods/Kaldaien__UnX"]
-	path = mods/Kaldaien__UnX
+[submodule "mods/kaldaien-unx"]
+	path = mods/kaldaien-unx
 	url = https://github.com/Kaldaien/UnX.git
 	shallow = true
-[submodule "mods/lawhsia__pbirdman-FFX-The-Challenge-HD-v2.6F"]
-	path = mods/lawhsia__pbirdman-FFX-The-Challenge-HD-v2.6F
+[submodule "mods/lawhsia-pbirdman-ffx-the-challenge-hd-v2.6f"]
+	path = mods/lawhsia-pbirdman-ffx-the-challenge-hd-v2.6f
 	url = https://github.com/lawhsia/pbirdman-FFX-The-Challenge-HD-v2.6F.git
 	shallow = true
-[submodule "mods/mencelot__ffx-rtx"]
-	path = mods/mencelot__ffx-rtx
+[submodule "mods/mencelot-ffx-rtx"]
+	path = mods/mencelot-ffx-rtx
 	url = https://github.com/mencelot/ffx-rtx.git
 	shallow = true
-[submodule "mods/mrpapa987__ffx-vr"]
-	path = mods/mrpapa987__ffx-vr
+[submodule "mods/mrpapa987-ffx-vr"]
+	path = mods/mrpapa987-ffx-vr
 	url = https://github.com/mrpapa987/ffx-vr.git
 	shallow = true
-[submodule "mods/Ricky-James__FFXCSS"]
-	path = mods/Ricky-James__FFXCSS
+[submodule "mods/ricky-james-ffxcss"]
+	path = mods/ricky-james-ffxcss
 	url = https://github.com/Ricky-James/FFXCSS.git
 	shallow = true
-[submodule "mods/roblesi__ffx-lsfg-fast-loads"]
-	path = mods/roblesi__ffx-lsfg-fast-loads
+[submodule "mods/roblesi-ffx-lsfg-fast-loads"]
+	path = mods/roblesi-ffx-lsfg-fast-loads
 	url = https://github.com/roblesi/ffx-lsfg-fast-loads.git
 	shallow = true
-[submodule "mods/TheShro__FFX-True-Break-Damage-Limit"]
-	path = mods/TheShro__FFX-True-Break-Damage-Limit
+[submodule "mods/theshro-ffx-true-break-damage-limit"]
+	path = mods/theshro-ffx-true-break-damage-limit
 	url = https://github.com/TheShro/FFX-True-Break-Damage-Limit.git
 	shallow = true
-[submodule "mods/WanxTitanx__ffx-spira-reforged"]
-	path = mods/WanxTitanx__ffx-spira-reforged
+[submodule "mods/wanxtitanx-ffx-spira-reforged"]
+	path = mods/wanxtitanx-ffx-spira-reforged
 	url = https://github.com/WanxTitanx/ffx-spira-reforged.git
 	shallow = true
-[submodule "mods/wwwroot__FFX-Cutscene-Skip-Turbo"]
-	path = mods/wwwroot__FFX-Cutscene-Skip-Turbo
+[submodule "mods/wwwroot-ffx-cutscene-skip-turbo"]
+	path = mods/wwwroot-ffx-cutscene-skip-turbo
 	url = https://github.com/wwwroot/FFX-Cutscene-Skip-Turbo.git
 	shallow = true
-[submodule "mods/XenusVale__seymour-reborn"]
-	path = mods/XenusVale__seymour-reborn
+[submodule "mods/xenusvale-seymour-reborn"]
+	path = mods/xenusvale-seymour-reborn
 	url = https://github.com/XenusVale/seymour-reborn.git
 	shallow = true
-[submodule "mods/XenusVale__sin-reborn"]
-	path = mods/XenusVale__sin-reborn
+[submodule "mods/xenusvale-sin-reborn"]
+	path = mods/xenusvale-sin-reborn
 	url = https://github.com/XenusVale/sin-reborn.git
 	shallow = true
-[submodule "mods/XenusVale__sin-unleashed"]
-	path = mods/XenusVale__sin-unleashed
+[submodule "mods/xenusvale-sin-unleashed"]
+	path = mods/xenusvale-sin-unleashed
 	url = https://github.com/XenusVale/sin-unleashed.git
 	shallow = true
-[submodule "mods/yutamago__ffx-demaster"]
-	path = mods/yutamago__ffx-demaster
+[submodule "mods/yutamago-ffx-demaster"]
+	path = mods/yutamago-ffx-demaster
 	url = https://github.com/yutamago/ffx-demaster.git
 	shallow = true
-[submodule "mods/yutamago__ffx-mods"]
-	path = mods/yutamago__ffx-mods
+[submodule "mods/yutamago-ffx-mods"]
+	path = mods/yutamago-ffx-mods
 	url = https://github.com/yutamago/ffx-mods.git
 	shallow = true
-[submodule "randomizers/BitPatty__FFXRandomizer"]
-	path = randomizers/BitPatty__FFXRandomizer
+[submodule "randomizers/bitpatty-ffxrandomizer"]
+	path = randomizers/bitpatty-ffxrandomizer
 	url = https://github.com/BitPatty/FFXRandomizer.git
 	shallow = true
-[submodule "randomizers/Fenrir329__FFX-Randomizer"]
-	path = randomizers/Fenrir329__FFX-Randomizer
+[submodule "randomizers/fenrir329-ffx-randomizer"]
+	path = randomizers/fenrir329-ffx-randomizer
 	url = https://github.com/Fenrir329/FFX-Randomizer.git
 	shallow = true
-[submodule "randomizers/shea093__FFX-2-Remaster-Randomizer"]
-	path = randomizers/shea093__FFX-2-Remaster-Randomizer
+[submodule "randomizers/shea093-ffx-2-remaster-randomizer"]
+	path = randomizers/shea093-ffx-2-remaster-randomizer
 	url = https://github.com/shea093/FFX-2-Remaster-Randomizer.git
 	shallow = true
-[submodule "randomizers/ybadragon__ffx-randomizer"]
-	path = randomizers/ybadragon__ffx-randomizer
+[submodule "randomizers/ybadragon-ffx-randomizer"]
+	path = randomizers/ybadragon-ffx-randomizer
 	url = https://github.com/ybadragon/ffx-randomizer.git
 	shallow = true
-[submodule "tools/BitPatty__ffx-checksum-repair-tool"]
-	path = tools/BitPatty__ffx-checksum-repair-tool
+[submodule "tools/bitpatty-ffx-checksum-repair-tool"]
+	path = tools/bitpatty-ffx-checksum-repair-tool
 	url = https://github.com/BitPatty/ffx-checksum-repair-tool.git
 	shallow = true
-[submodule "tools/bplu4t2f__ffx-save-editor"]
-	path = tools/bplu4t2f__ffx-save-editor
+[submodule "tools/bplu4t2f-ffx-save-editor"]
+	path = tools/bplu4t2f-ffx-save-editor
 	url = https://github.com/bplu4t2f/ffx-save-editor.git
 	shallow = true
-[submodule "tools/CheyckHildebrand__Spira-Modifier"]
-	path = tools/CheyckHildebrand__Spira-Modifier
+[submodule "tools/cheyckhildebrand-spira-modifier"]
+	path = tools/cheyckhildebrand-spira-modifier
 	url = https://github.com/CheyckHildebrand/Spira-Modifier.git
 	shallow = true
-[submodule "tools/Das_Misc__FFX_HD_Save_Editor"]
-	path = tools/Das_Misc__FFX_HD_Save_Editor
+[submodule "tools/das-misc-ffx-hd-save-editor"]
+	path = tools/das-misc-ffx-hd-save-editor
 	url = https://gitlab.com/Das_Misc/FFX_HD_Save_Editor.git
 	shallow = true
-[submodule "tools/EvelynTSMG__fh-tools-atelier"]
-	path = tools/EvelynTSMG__fh-tools-atelier
+[submodule "tools/evelyntsmg-fh-tools-atelier"]
+	path = tools/evelyntsmg-fh-tools-atelier
 	url = https://github.com/EvelynTSMG/fh-tools-atelier.git
 	shallow = true
-[submodule "tools/EvelynTSMG__fh-tools-step"]
-	path = tools/EvelynTSMG__fh-tools-step
+[submodule "tools/evelyntsmg-fh-tools-step"]
+	path = tools/evelyntsmg-fh-tools-step
 	url = https://github.com/EvelynTSMG/fh-tools-step.git
 	shallow = true
-[submodule "tools/fahrenheit-crew__fh-mods-template"]
-	path = tools/fahrenheit-crew__fh-mods-template
+[submodule "tools/fahrenheit-crew-fh-mods-template"]
+	path = tools/fahrenheit-crew-fh-mods-template
 	url = https://github.com/fahrenheit-crew/fh-mods-template.git
 	shallow = true
-[submodule "tools/ffgriever__dds-phyre-tool"]
-	path = tools/ffgriever__dds-phyre-tool
+[submodule "tools/ffgriever-dds-phyre-tool"]
+	path = tools/ffgriever-dds-phyre-tool
 	url = https://gitlab.com/ffgriever/dds-phyre-tool.git
 	shallow = true
-[submodule "tools/HeartlessSeph__FFX2-010-Templates"]
-	path = tools/HeartlessSeph__FFX2-010-Templates
-	url = https://github.com/HeartlessSeph/FFX2-010-Templates.git
-	shallow = true
-[submodule "tools/HeartlessSeph__FFX_EBP_Model_Replacer"]
-	path = tools/HeartlessSeph__FFX_EBP_Model_Replacer
+[submodule "tools/heartlessseph-ffx-ebp-model-replacer"]
+	path = tools/heartlessseph-ffx-ebp-model-replacer
 	url = https://github.com/HeartlessSeph/FFX_EBP_Model_Replacer.git
 	shallow = true
-[submodule "tools/jshethbright__FFXPerfected"]
-	path = tools/jshethbright__FFXPerfected
+[submodule "tools/heartlessseph-ffx2-010-templates"]
+	path = tools/heartlessseph-ffx2-010-templates
+	url = https://github.com/HeartlessSeph/FFX2-010-Templates.git
+	shallow = true
+[submodule "tools/jshethbright-ffxperfected"]
+	path = tools/jshethbright-ffxperfected
 	url = https://github.com/jshethbright/FFXPerfected.git
 	shallow = true
-[submodule "tools/Kaldaien__VBFExtract"]
-	path = tools/Kaldaien__VBFExtract
+[submodule "tools/kaldaien-vbfextract"]
+	path = tools/kaldaien-vbfextract
 	url = https://github.com/Kaldaien/VBFExtract.git
 	shallow = true
-[submodule "tools/Karifean__FFXDataParser"]
-	path = tools/Karifean__FFXDataParser
+[submodule "tools/karifean-ffxdataparser"]
+	path = tools/karifean-ffxdataparser
 	url = https://github.com/Karifean/FFXDataParser.git
 	shallow = true
-[submodule "tools/michivi__vbf-fs"]
-	path = tools/michivi__vbf-fs
+[submodule "tools/michivi-vbf-fs"]
+	path = tools/michivi-vbf-fs
 	url = https://github.com/michivi/vbf-fs.git
 	shallow = true
-[submodule "tools/Nathan771__FFX-2_binary_editor"]
-	path = tools/Nathan771__FFX-2_binary_editor
+[submodule "tools/nathan771-ffx-2-binary-editor"]
+	path = tools/nathan771-ffx-2-binary-editor
 	url = https://github.com/Nathan771/FFX-2_binary_editor.git
 	shallow = true
-[submodule "tools/NfgOdin__FFX-Phyre-Tool"]
-	path = tools/NfgOdin__FFX-Phyre-Tool
-	url = https://github.com/NfgOdin/FFX-Phyre-Tool.git
-	shallow = true
-[submodule "tools/NfgOdin__FFX_AI_Tool"]
-	path = tools/NfgOdin__FFX_AI_Tool
+[submodule "tools/nfgodin-ffx-ai-tool"]
+	path = tools/nfgodin-ffx-ai-tool
 	url = https://github.com/NfgOdin/FFX_AI_Tool.git
 	shallow = true
-[submodule "tools/NfgOdin__FFX_Audio_Tool"]
-	path = tools/NfgOdin__FFX_Audio_Tool
+[submodule "tools/nfgodin-ffx-audio-tool"]
+	path = tools/nfgodin-ffx-audio-tool
 	url = https://github.com/NfgOdin/FFX_Audio_Tool.git
 	shallow = true
-[submodule "tools/NfgOdin__FFX_Shop_Tool"]
-	path = tools/NfgOdin__FFX_Shop_Tool
+[submodule "tools/nfgodin-ffx-phyre-tool"]
+	path = tools/nfgodin-ffx-phyre-tool
+	url = https://github.com/NfgOdin/FFX-Phyre-Tool.git
+	shallow = true
+[submodule "tools/nfgodin-ffx-shop-tool"]
+	path = tools/nfgodin-ffx-shop-tool
 	url = https://github.com/NfgOdin/FFX_Shop_Tool.git
 	shallow = true
-[submodule "tools/NfgOdin__FFX_Sphere_Grid_Tool"]
-	path = tools/NfgOdin__FFX_Sphere_Grid_Tool
+[submodule "tools/nfgodin-ffx-sphere-grid-tool"]
+	path = tools/nfgodin-ffx-sphere-grid-tool
 	url = https://github.com/NfgOdin/FFX_Sphere_Grid_Tool.git
 	shallow = true
-[submodule "tools/NfgOdin__Spira_Text_Tool"]
-	path = tools/NfgOdin__Spira_Text_Tool
+[submodule "tools/nfgodin-spira-text-tool"]
+	path = tools/nfgodin-spira-text-tool
 	url = https://github.com/NfgOdin/Spira_Text_Tool.git
 	shallow = true
-[submodule "tools/osdanova__FFXProjectEditor"]
-	path = tools/osdanova__FFXProjectEditor
+[submodule "tools/osdanova-ffxprojecteditor"]
+	path = tools/osdanova-ffxprojecteditor
 	url = https://github.com/osdanova/FFXProjectEditor.git
 	shallow = true
-[submodule "tools/Pika15959__Blitzball_Editor_workInProgress"]
-	path = tools/Pika15959__Blitzball_Editor_workInProgress
+[submodule "tools/pika15959-blitzball-editor-workinprogress"]
+	path = tools/pika15959-blitzball-editor-workinprogress
 	url = https://github.com/Pika15959/Blitzball_Editor_workInProgress.git
 	shallow = true
-[submodule "tools/roblesi__ffx-steamos-setup"]
-	path = tools/roblesi__ffx-steamos-setup
+[submodule "tools/roblesi-ffx-steamos-setup"]
+	path = tools/roblesi-ffx-steamos-setup
 	url = https://github.com/roblesi/ffx-steamos-setup.git
 	shallow = true
-[submodule "tools/the1corrupted__ffx-save-editor-all-platform"]
-	path = tools/the1corrupted__ffx-save-editor-all-platform
+[submodule "tools/the1corrupted-ffx-save-editor-all-platform"]
+	path = tools/the1corrupted-ffx-save-editor-all-platform
 	url = https://github.com/the1corrupted/ffx-save-editor-all-platform.git
 	shallow = true
-[submodule "tools/trowgundam__Untitled-Project-X-Config"]
-	path = tools/trowgundam__Untitled-Project-X-Config
+[submodule "tools/trowgundam-untitled-project-x-config"]
+	path = tools/trowgundam-untitled-project-x-config
 	url = https://github.com/trowgundam/Untitled-Project-X-Config.git
 	shallow = true
-[submodule "tools/WanxTitanx__ffx-editor-releases"]
-	path = tools/WanxTitanx__ffx-editor-releases
+[submodule "tools/wanxtitanx-ffx-editor-releases"]
+	path = tools/wanxtitanx-ffx-editor-releases
 	url = https://github.com/WanxTitanx/ffx-editor-releases.git
 	shallow = true
-[submodule "tools/WanxTitanx__ffx-magic-re"]
-	path = tools/WanxTitanx__ffx-magic-re
+[submodule "tools/wanxtitanx-ffx-magic-re"]
+	path = tools/wanxtitanx-ffx-magic-re
 	url = https://github.com/WanxTitanx/ffx-magic-re.git
 	shallow = true
-[submodule "tools/XenusVale__ffx-decompression-project"]
-	path = tools/XenusVale__ffx-decompression-project
+[submodule "tools/xenusvale-ffx-decompression-project"]
+	path = tools/xenusvale-ffx-decompression-project
 	url = https://github.com/XenusVale/ffx-decompression-project.git
 	shallow = true
-[submodule "tools/yutamago__ffx-atel-sharp"]
-	path = tools/yutamago__ffx-atel-sharp
+[submodule "tools/yutamago-ffx-atel-sharp"]
+	path = tools/yutamago-ffx-atel-sharp
 	url = https://github.com/yutamago/ffx-atel-sharp.git
 	shallow = true
-[submodule "tools/yutamago__ffx-mod-skills"]
-	path = tools/yutamago__ffx-mod-skills
+[submodule "tools/yutamago-ffx-mod-skills"]
+	path = tools/yutamago-ffx-mod-skills
 	url = https://github.com/yutamago/ffx-mod-skills.git
 	shallow = true
-[submodule "tools/yutamago__ffx-music-studio"]
-	path = tools/yutamago__ffx-music-studio
+[submodule "tools/yutamago-ffx-music-studio"]
+	path = tools/yutamago-ffx-music-studio
 	url = https://github.com/yutamago/ffx-music-studio.git
 	shallow = true
-[submodule "trainers/AlvOps__ffx-wayland-lightning-dodger-x2speed"]
-	path = trainers/AlvOps__ffx-wayland-lightning-dodger-x2speed
+[submodule "trainers/alvops-ffx-wayland-lightning-dodger-x2speed"]
+	path = trainers/alvops-ffx-wayland-lightning-dodger-x2speed
 	url = https://github.com/AlvOps/ffx-wayland-lightning-dodger-x2speed.git
 	shallow = true
-[submodule "trainers/aurasphere__ffx-thunder-dodger"]
-	path = trainers/aurasphere__ffx-thunder-dodger
+[submodule "trainers/aurasphere-ffx-thunder-dodger"]
+	path = trainers/aurasphere-ffx-thunder-dodger
 	url = https://github.com/aurasphere/ffx-thunder-dodger.git
 	shallow = true
-[submodule "trainers/carlos026__ffxTrainer"]
-	path = trainers/carlos026__ffxTrainer
+[submodule "trainers/carlos026-ffxtrainer"]
+	path = trainers/carlos026-ffxtrainer
 	url = https://github.com/carlos026/ffxTrainer.git
 	shallow = true
-[submodule "trainers/dsabre__ffx-lighting-dodger"]
-	path = trainers/dsabre__ffx-lighting-dodger
+[submodule "trainers/dsabre-ffx-lighting-dodger"]
+	path = trainers/dsabre-ffx-lighting-dodger
 	url = https://github.com/dsabre/ffx-lighting-dodger.git
 	shallow = true
-[submodule "trainers/Fniss__FFXLightningDodge"]
-	path = trainers/Fniss__FFXLightningDodge
+[submodule "trainers/fniss-ffxlightningdodge"]
+	path = trainers/fniss-ffxlightningdodge
 	url = https://github.com/Fniss/FFXLightningDodge.git
 	shallow = true
-[submodule "trainers/Kaldaien__Farplane"]
-	path = trainers/Kaldaien__Farplane
+[submodule "trainers/kaldaien-farplane"]
+	path = trainers/kaldaien-farplane
 	url = https://github.com/Kaldaien/Farplane.git
 	shallow = true
-[submodule "trainers/PhilipArmstead__FFX-Trainer"]
-	path = trainers/PhilipArmstead__FFX-Trainer
+[submodule "trainers/philiparmstead-ffx-trainer"]
+	path = trainers/philiparmstead-ffx-trainer
 	url = https://github.com/PhilipArmstead/FFX-Trainer.git
 	shallow = true
-[submodule "translations/deymon28__FFX-trans"]
-	path = translations/deymon28__FFX-trans
+[submodule "translations/deymon28-ffx-trans"]
+	path = translations/deymon28-ffx-trans
 	url = https://github.com/deymon28/FFX-trans.git
 	shallow = true
-[submodule "translations/ManoXande__FFX-2-Traducao-PT-BR"]
-	path = translations/ManoXande__FFX-2-Traducao-PT-BR
+[submodule "translations/manoxande-ffx-2-traducao-pt-br"]
+	path = translations/manoxande-ffx-2-traducao-pt-br
 	url = https://github.com/ManoXande/FFX-2-Traducao-PT-BR.git
 	shallow = true
-[submodule "translations/WanxTitanx__ffx-translation-ptbr"]
-	path = translations/WanxTitanx__ffx-translation-ptbr
+[submodule "translations/wanxtitanx-ffx-translation-ptbr"]
+	path = translations/wanxtitanx-ffx-translation-ptbr
 	url = https://github.com/WanxTitanx/ffx-translation-ptbr.git
 	shallow = true
